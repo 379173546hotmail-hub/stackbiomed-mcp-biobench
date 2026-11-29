@@ -3,6 +3,11 @@
 [![License: MIT + CC BY 4.0](https://img.shields.io/badge/License-MIT%20(Code)%20%7C%20CC%20BY%204.0%20(Data)-2F6649.svg)](./LICENSE)
 [![NIH DSLD v9.4.0](https://img.shields.io/badge/NIH%20DSLD-N%3D121%2C959%20On--Market-1E3D2F.svg)](https://stackbiomed.com/data/)
 [![BioBench v1.0](https://img.shields.io/badge/BioBench%20v1.0-42%20Ground--Truth%20Cases-3D7A58.svg)](https://stackbiomed.com/benchmark/)
+[![Glama MCP Server](https://glama.ai/mcp/servers/379173546hotmail-hub/stackbiomed-mcp-biobench/badges/score.svg)](https://glama.ai/mcp/servers/379173546hotmail-hub/stackbiomed-mcp-biobench)
+
+<a href="https://glama.ai/mcp/servers/379173546hotmail-hub/stackbiomed-mcp-biobench">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/379173546hotmail-hub/stackbiomed-mcp-biobench/badges/card.svg" alt="StackBiomed Biomedical MCP Server" />
+</a>
 
 **Zero-cloud, zero-PHI computational pharmacology infrastructure for grounding biomedical LLMs, clinical RAG pipelines, and AI coding/research agents (Claude Desktop, Cursor, Windsurf, LangGraph).**
 
