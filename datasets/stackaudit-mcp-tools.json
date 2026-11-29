@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "2025-03-26",
+  "serverName": "stackaudit-biomedicine-readonly",
+  "version": "1.0.0",
+  "description": "Zero-cloud, read-only computational pharmacology & supplement grounding tool suite backed by StackBiomed CC BY 4.0 NIH ODS/DSLD/PubMed datasets.",
+  "homepage": "https://stackbiomed.com/developers/",
+  "license": "CC BY 4.0",
+  "privacyGuarantee": "All stack calculations run locally against downloaded CC BY 4.0 static JSON rulesets. Zero personal health data is transmitted to StackBiomed servers.",
+  "dataSources": {
+    "openDatasetJson": "https://stackbiomed.com/datasets/stackaudit-open-dataset-v3.json",
+    "pharmacologyJson": "https://stackbiomed.com/datasets/stackaudit-pharmacology-v1.json",
+    "benchmarkJson": "https://stackbiomed.com/datasets/stackaudit-llm-grounding-benchmark-v1.json",
+    "llmsFullTxt": "https://stackbiomed.com/llms-full.txt"
+  },
+  "tools": [
+    {
+      "name": "lookup_nih_ul_and_pathway",
+      "description": "Return adult NIH RDA, statutory NIH Tolerable Upper Intake Level (UL), form-specific UL exemptions, molecular transporter pathways, NIH DSLD v9.4.0 label quantiles, and verified PubMed PMID for a dietary supplement ingredient.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "ingredientId": {
+            "type": "string",
+            "description": "Canonical slug such as magnesium, zinc, vitamin-b6, vitamin-d3, folate, iron, omega-3"
+          }
+        },
+        "required": [
+          "ingredientId"
+        ]
+      }
+    },
+    {
+      "name": "check_nutrient_interaction",
+      "description": "Evaluate deterministic nutrient-nutrient antagonism, competition, or synergy between two ingredients, returning evidence grade, chronic stoichiometry vs acute timing boundary, DSLD co-occurrence count, and verified PubMed PMIDs.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "ingredientA": {
+            "type": "string"
+          },
+          "ingredientB": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "ingredientA",
+          "ingredientB"
+        ]
+      }
+    },
+    {
+      "name": "audit_supplement_stack_local",
+      "description": "Run local deterministic cumulative elemental summation, intake-scope-aware NIH UL checks (Supplement-only vs Total food + supplements; Age 51+ Calcium 2,000 mg), decoupled Safety Score (-25/-10 UL, -15 high antagonism) vs Optimization Score (-8 same-window competition or sub-optimal forms, -5 optional co-factors), and 4-window circadian scheduling without cloud upload.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ingredientId": {
+                  "type": "string"
+                },
+                "chemicalForm": {
+                  "type": "string"
+                },
+                "dailyElementalAmount": {
+                  "type": "number"
+                },
+                "unit": {
+                  "type": "string",
+                  "enum": [
+                    "mg",
+                    "mcg",
+                    "IU"
+                  ]
+                }
+              },
+              "required": [
+                "ingredientId",
+                "dailyElementalAmount",
+                "unit"
+              ]
+            }
+          }
+        },
+        "required": [
+          "items"
+        ]
+      }
+    },
+    {
+      "name": "lookup_drug_nutrient_pathway",
+      "description": "Retrieve PubMed-verified drug-nutrient depletion, CYP3A4/P-gp botanical interaction, or nutrigenomics (MTHFR C677T) mechanisms, monitoring biomarkers, applicability boundaries, and clinical safeguards.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "slug": {
+            "type": "string",
+            "enum": [
+              "metformin-vitamin-b12",
+              "ppi-magnesium-b12-iron",
+              "statins-coq10",
+              "mthfr-c677t-folate-5mthf",
+              "cyp3a4-pgp-botanical-interactions",
+              "levothyroxine-iron-calcium-spacing",
+              "warfarin-vitamin-k2-anticoagulants",
+              "acei-arb-potassium-hyperkalemia"
+            ]
+          }
+        },
+        "required": [
+          "slug"
+        ]
+      }
+    },
+    {
+      "name": "search_nih_dsld_labels",
+      "description": "Read-only lookup against the live NIH Dietary Supplement Label Database (DSLD v9) via /api/dsld-search returning active On-Market product labels.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "type": "string",
+            "description": "Brand name, product keyword, or numeric NIH DSLD ID"
+          }
+        },
+        "required": [
+          "q"
+        ]
+      }
+    }
+  ]
+}

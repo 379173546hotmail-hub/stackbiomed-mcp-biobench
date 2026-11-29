@@ -1,0 +1,2610 @@
+{
+  "schema": "https://stackbiomed.com/openapi.json",
+  "title": "StackBiomed Open Supplement Interaction, NIH UL & DSLD Co-Occurrence Dataset",
+  "version": "2026.11.9",
+  "releaseManifest": {
+    "siteRelease": "2026.11.9",
+    "rulesetVersion": "2026.11.9",
+    "datasetVersion": "2026.11.9",
+    "dsldParserVersion": "2.1.0",
+    "dsldCorpusVersion": "NIH DSLD v9.4.0",
+    "lastVerifiedDate": "2026-11-29"
+  },
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "attributionUrl": "https://stackbiomed.com/data/",
+  "generatedDate": "2026-11-29",
+  "relatedArtifacts": {
+    "pharmacologyDatasetUrl": "https://stackbiomed.com/datasets/stackaudit-pharmacology-v1.json",
+    "llmGroundingBenchmarkUrl": "https://stackbiomed.com/datasets/stackaudit-llm-grounding-benchmark-v1.json",
+    "mcpToolsManifestUrl": "https://stackbiomed.com/datasets/stackaudit-mcp-tools.json",
+    "openApiSpecUrl": "https://stackbiomed.com/openapi.json",
+    "llmsFullUrl": "https://stackbiomed.com/llms-full.txt"
+  },
+  "dsldCorpus": {
+    "totalOnMarketLabels": 121959,
+    "focusedOnMarketLabels": 87643,
+    "multivitaminOnMarketLabels": 34306,
+    "datasetSource": "NIH Dietary Supplement Label Database (DSLD v9.4.0 Bulk CSV, January 2026)",
+    "datasetSha256": "058ce9867ad13c66d51a56fdaaa2015747cea2c27f55aaa6631e9d5e831fb05a"
+  },
+  "ingredients": [
+    {
+      "id": "alpha-lipoic-acid",
+      "displayName": "Alpha-Lipoic Acid (ALA)",
+      "category": "LongevityCompound",
+      "standardUnit": "mg",
+      "nihRda": null,
+      "nihUl": null,
+      "ulAge51Plus": null,
+      "ulBasis": null,
+      "ulSourceUrl": null,
+      "referenceCeiling": {
+        "value": 1200,
+        "unit": "mg",
+        "basis": "Clinical Neuropathy Trial Ceiling (Not an NIH UL): No NIH UL exists. Adult neuropathy trials generally study 600–1,200 mg/day; rare HLA-associated Insulin Autoimmune Syndrome (IAS) severe hypoglycemia has been reported."
+      },
+      "ulWarningNote": "No NIH UL exists; 600–1,200 mg/day is the typical RCT range. Case reports link supplemental alpha-lipoic acid to rare Insulin Autoimmune Syndrome (IAS) recurrent hypoglycemia.",
+      "ulPubmedId": "38205823",
+      "ulCitationTitle": "Alpha-lipoic acid for diabetic peripheral neuropathy.",
+      "solubility": "water",
+      "preferredSlot": "morning_fasted",
+      "dsldOnMarketLabelCount": 2941,
+      "dsldMedianDose": 50,
+      "commonForms": [
+        {
+          "name": "Sodium R-Lipoate (Na-R-ALA)",
+          "quality": "preferred",
+          "note": "Stabilized biologically active R-enantiomer with 10-to-20x higher peak plasma Cmax and no polymerisation."
+        },
+        {
+          "name": "Racemic R/S-Alpha-Lipoic Acid",
+          "quality": "ok",
+          "note": "50/50 synthetic mixture; the unnatural S-enantiomer can partially antagonize R-ALA binding."
+        }
+      ],
+      "antagonists": [
+        {
+          "targetIngredientId": "biotin",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Space >=300–600 mg alpha-lipoic acid from dedicated biotin supplements by 2–3 hours (and stop high-dose biotin >=48h before blood immunoassay labs).",
+          "severity": "moderate_competition",
+          "title": "Shared SMVT (SLC5A6) Intestinal Transporter Substrate",
+          "mechanismSummary": "Biotin, pantothenic acid, and lipoic acid share transport affinity on the Sodium-Dependent Multivitamin Transporter (SMVT / SLC5A6), creating plausible luminal uptake competition at high pharmacologic ALA doses.",
+          "pubmedId": "22420308",
+          "evidence": {
+            "pmid": "22420308",
+            "level": "review",
+            "supports": "partial",
+            "note": "SMVT (SLC5A6) molecular review establishing shared translocation of biotin and lipoic acid."
+          },
+          "separationHours": 3,
+          "citationTitle": "Sodium dependent multivitamin transporter (SMVT): a potential target for drug delivery."
+        },
+        {
+          "targetIngredientId": "iron",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Take iron and alpha-lipoic acid in separate dosing windows.",
+          "severity": "moderate_competition",
+          "title": "Proposed Luminal Chelation of Free Iron by Lipoic Acid",
+          "mechanismSummary": "Chemical metal-binding properties of alpha-lipoic acid could theoretically reduce unbound luminal iron uptake, though clinical human absorption studies are lacking.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Chemical chelation hypothesis."
+          },
+          "separationHours": 2,
+          "citationTitle": ""
+        }
+      ],
+      "synergies": [],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "ashwagandha",
+      "displayName": "Ashwagandha",
+      "category": "Botanical",
+      "standardUnit": "mg",
+      "nihRda": null,
+      "nihUl": null,
+      "ulAge51Plus": null,
+      "ulBasis": null,
+      "ulSourceUrl": null,
+      "referenceCeiling": {
+        "value": 1200,
+        "unit": "mg",
+        "basis": "Standardized Root Extract Ceiling (Not an NIH UL): No NIH UL exists. Most stress/sleep RCTs use 300–600 mg/day of standardized Withania somnifera root extract; rare herb-induced liver injury and thyroid stimulation require monitoring."
+      },
+      "ulWarningNote": "No NIH UL exists. Clinical stress trials use 300–600 mg/day standardized root extract; prolonged or stacked extract use warrants monitoring for rare ashwagandha-associated hepatotoxicity.",
+      "ulPubmedId": "42858054",
+      "ulCitationTitle": "Efficacy and Safety of Saffron and Ashwagandha for Stress-Related Mental Health Outcomes: A Systematic Review of Randomized Controlled Trials.",
+      "solubility": "water",
+      "preferredSlot": "evening_meal",
+      "dsldOnMarketLabelCount": 2667,
+      "dsldMedianDose": 250,
+      "commonForms": [
+        {
+          "name": "KSM-66 Root-Only Extract (5% Withanolides)",
+          "quality": "preferred",
+          "note": "Full-spectrum root-only extraction avoiding cytotoxic leaf withaferin A."
+        },
+        {
+          "name": "Sensoril Root + Leaf Extract (10% Withanolides)",
+          "quality": "ok",
+          "note": "More sedating profile suited for evening cortisol reduction."
+        },
+        {
+          "name": "Unstandardized Whole Root/Leaf Powder",
+          "quality": "inferior",
+          "note": "Variable withanolide potency and higher risk of leaf-derived alkaloid hepatotoxicity."
+        }
+      ],
+      "antagonists": [],
+      "synergies": [],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "berberine",
+      "displayName": "Berberine",
+      "category": "Botanical",
+      "standardUnit": "mg",
+      "nihRda": null,
+      "nihUl": null,
+      "ulAge51Plus": null,
+      "ulBasis": null,
+      "ulSourceUrl": null,
+      "referenceCeiling": {
+        "value": 1500,
+        "unit": "mg",
+        "basis": "Clinical Trial Dose Ceiling (Not an NIH UL): No NIH UL exists for botanical alkaloids. Short-term metabolic RCTs typically test 500 mg two or three times daily (1,000–1,500 mg/day); higher intakes increase GI side effects and CYP3A4/P-gp drug interaction risk."
+      },
+      "ulWarningNote": "No NIH UL exists. Short-term human trials commonly top out at 1,500 mg/day; GI symptoms (constipation, diarrhea) and cytochrome P450 / P-glycoprotein drug interactions require medical supervision.",
+      "ulPubmedId": "36999891",
+      "ulCitationTitle": "Berberine and health outcomes: An umbrella review.",
+      "solubility": "water",
+      "preferredSlot": "evening_meal",
+      "dsldOnMarketLabelCount": 499,
+      "dsldMedianDose": 500,
+      "commonForms": [
+        {
+          "name": "Berberine Phytosome / Dihydroberberine",
+          "quality": "preferred",
+          "note": "4-to-5x higher oral bioavailability than standard Berberine HCl with lower GI distress."
+        },
+        {
+          "name": "Berberine HCl (500 mg Standardized)",
+          "quality": "ok",
+          "note": "Gold-standard form used in clinical glycemic trials (500 mg 2-3x daily with meals)."
+        }
+      ],
+      "antagonists": [],
+      "synergies": [
+        {
+          "partnerIngredientId": "chromium",
+          "mechanismSummary": "12-week double-blind placebo-controlled RCT (`42738972`, n=93 adults with obesity) combining berberine (1,000 mg), mulberry extract, and chromium picolinate (644 mcg) improved Matsuda insulin sensitivity by 28% vs placebo (note multi-ingredient arm cannot isolate single-agent synergy).",
+          "pubmedId": "42738972",
+          "evidence": {
+            "pmid": "42738972",
+            "level": "human_rct",
+            "supports": "direct",
+            "note": "12-week RCT of fixed-dose berberine + white mulberry + chromium picolinate; author abstract notes individual component synergy remains undetermined."
+          },
+          "citationTitle": "Effects of Berberine, White Mulberry Leaf Extract and Chromium Picolinate on Body Composition and Insulin Resistance in Adults with Obesity: A Randomized Controlled Trial."
+        }
+      ],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "biotin",
+      "displayName": "Biotin (Vitamin B7)",
+      "category": "Vitamin",
+      "standardUnit": "mcg",
+      "nihRda": 30,
+      "nihUl": null,
+      "ulAge51Plus": null,
+      "ulBasis": null,
+      "ulSourceUrl": null,
+      "referenceCeiling": null,
+      "ulWarningNote": "No NIH UL exists for biological toxicity, EXCEPT supraphysiologic supplemental biotin (5–100 mg/day) causes severe laboratory immunoassay interference (false thyroid, troponin, and hormone results); pause >=48h before venipuncture.",
+      "ulPubmedId": "31956746",
+      "ulCitationTitle": "Chemistry of Biotin-Streptavidin and the Growing Concern of an Emerging Biotin Interference in Clinical Immunoassays.",
+      "solubility": "water",
+      "preferredSlot": "morning_fasted",
+      "dsldOnMarketLabelCount": 9525,
+      "dsldMedianDose": 151,
+      "commonForms": [
+        {
+          "name": "D-Biotin",
+          "quality": "preferred",
+          "note": "Biologically active isomer absorbed via the SMVT carrier."
+        }
+      ],
+      "antagonists": [
+        {
+          "targetIngredientId": "alpha-lipoic-acid",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Separate daily high-dose ALA and standalone biotin by 2–3 hours.",
+          "severity": "moderate_competition",
+          "title": "Shared SMVT (SLC5A6) Intestinal Transporter Competition",
+          "mechanismSummary": "High supplemental alpha-lipoic acid shares the intestinal SMVT (SLC5A6) carrier with biotin, potentially reducing acute fractional biotin transport across enterocytes.",
+          "pubmedId": "22420308",
+          "evidence": {
+            "pmid": "22420308",
+            "level": "review",
+            "supports": "partial",
+            "note": "SMVT (SLC5A6) substrate review covering biotin and lipoic acid."
+          },
+          "separationHours": 3,
+          "citationTitle": "Sodium dependent multivitamin transporter (SMVT): a potential target for drug delivery."
+        }
+      ],
+      "synergies": [
+        {
+          "partnerIngredientId": "chromium",
+          "mechanismSummary": "4-week T2DM randomized clinical trial (`17496732`, n=36) reported chromium picolinate + biotin improved plasma atherogenic index (AIP), triglycerides, and post-load glucose vs placebo.",
+          "pubmedId": "17496732",
+          "evidence": {
+            "pmid": "17496732",
+            "level": "human_rct",
+            "supports": "direct",
+            "note": "Double-blind RCT evaluating chromium picolinate and biotin co-administration."
+          },
+          "citationTitle": "Chromium picolinate and biotin combination reduces atherogenic index of plasma in patients with type 2 diabetes mellitus: a placebo-controlled, double-blinded, randomized clinical trial."
+        }
+      ],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "boron",
+      "displayName": "Boron",
+      "category": "Mineral",
+      "standardUnit": "mg",
+      "nihRda": null,
+      "nihUl": 20,
+      "ulAge51Plus": null,
+      "ulBasis": "total_food_and_supplement",
+      "ulSourceUrl": "https://ods.od.nih.gov/factsheets/Boron-HealthProfessional/",
+      "referenceCeiling": null,
+      "ulWarningNote": "Adult IOM Tolerable Upper Intake Level is 20 mg/day based on animal reproductive and developmental toxicity endpoints; nutritional bone studies generally use 1–3 mg/day.",
+      "ulPubmedId": "26770156",
+      "ulCitationTitle": "Nothing Boring About Boron.",
+      "solubility": "chelated",
+      "preferredSlot": "evening_meal",
+      "dsldOnMarketLabelCount": 3986,
+      "dsldMedianDose": 1,
+      "commonForms": [
+        {
+          "name": "Calcium Fructoborate / Boron Glycinate",
+          "quality": "preferred",
+          "note": "Plant-identical carbohydrate-boron complex or amino acid chelate with >90% absorption."
+        }
+      ],
+      "antagonists": [],
+      "synergies": [
+        {
+          "partnerIngredientId": "vitamin-d3",
+          "mechanismSummary": "Nutrition reviews (`26770156`) report low-dose boron (~3 mg/day) favorably modulates vitamin D utilization and osteogenic signaling.",
+          "pubmedId": "26770156",
+          "evidence": {
+            "pmid": "26770156",
+            "level": "review",
+            "supports": "partial",
+            "note": "Boron review covering vitamin D metabolism and bone turnover."
+          },
+          "citationTitle": "Nothing Boring About Boron."
+        },
+        {
+          "partnerIngredientId": "magnesium",
+          "mechanismSummary": "Boron reviews (`26770156`) report improved magnesium retention alongside calcium in cortical bone homeostasis.",
+          "pubmedId": "26770156",
+          "evidence": {
+            "pmid": "26770156",
+            "level": "review",
+            "supports": "partial",
+            "note": "Boron review covering dietary magnesium retention."
+          },
+          "citationTitle": "Nothing Boring About Boron."
+        }
+      ],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "calcium",
+      "displayName": "Calcium",
+      "category": "Mineral",
+      "standardUnit": "mg",
+      "nihRda": 1000,
+      "nihUl": 2500,
+      "ulAge51Plus": 2000,
+      "ulBasis": "total_food_and_supplement",
+      "ulSourceUrl": "https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/",
+      "referenceCeiling": null,
+      "ulWarningNote": "Adult NIH UL is 2,500 mg/day for ages 19–50 and drops to 2,000 mg/day at age 51+. High bolus calcium supplements increase nephrolithiasis risk and prompt acute serum calcium spikes.",
+      "ulPubmedId": "39937345",
+      "ulCitationTitle": "Calcium Supplementation- Efficacy and Safety.",
+      "solubility": "chelated",
+      "preferredSlot": "evening_meal",
+      "dsldOnMarketLabelCount": 20444,
+      "dsldMedianDose": 124,
+      "commonForms": [
+        {
+          "name": "Calcium Citrate",
+          "quality": "preferred",
+          "note": "Absorbed independently of gastric hydrochloric acid; lower risk of renal stone formation."
+        },
+        {
+          "name": "Microcrystalline Hydroxyapatite (MCHA)",
+          "quality": "preferred",
+          "note": "Whole-bone mineral complex providing calcium and phosphorus in physiological ratio."
+        },
+        {
+          "name": "Calcium Carbonate",
+          "quality": "inferior",
+          "note": "Requires acidic gastric pH with meals; causes rebound acid hypersecretion, bloating, and constipation."
+        }
+      ],
+      "antagonists": [
+        {
+          "targetIngredientId": "iron",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Avoid combining >=300–500 mg calcium boluses directly with therapeutic iron doses; space by 2–3 hours.",
+          "severity": "moderate_competition",
+          "title": "Acute Bolus Calcium Decreases Basolateral Ferroportin Iron Efflux",
+          "mechanismSummary": "In single-meal human studies and Caco-2 monolayers, bolus calcium transiently lowers basolateral ferroportin (FPN) abundance at 1.5 hours (reverting by 4 hours via rebound upregulation), reducing acute iron transfer while leaving chronic long-term iron status largely unaffected in most human trials.",
+          "pubmedId": "21462112",
+          "evidence": {
+            "pmid": "21462112",
+            "level": "review",
+            "supports": "partial",
+            "note": "Review + Caco-2 transport study showing short-term FPN downregulation and 4h rebound."
+          },
+          "separationHours": 2,
+          "citationTitle": "Calcium and iron absorption--mechanisms and public health relevance."
+        },
+        {
+          "targetIngredientId": "zinc",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Space >=500 mg calcium boluses from standalone zinc if maximizing trace-mineral absorption.",
+          "severity": "moderate_competition",
+          "title": "Theoretical Calcium-Phytate-Zinc Insoluble Precipitation",
+          "mechanismSummary": "High-dose calcium co-ingested with phytate-rich diets is hypothesized to form insoluble Ca-Zn-phytate complexes, though healthy adult trials on balanced supplements rarely show clinical zinc deficiency.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Theoretical phytate ternary-complex hypothesis."
+          },
+          "separationHours": 2,
+          "citationTitle": ""
+        },
+        {
+          "targetIngredientId": "magnesium",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Optional: space large (>=500 mg) calcium boluses from evening magnesium.",
+          "severity": "moderate_competition",
+          "title": "Proposed High-Bolus Divalent Cation Competition (Calcium vs Magnesium)",
+          "mechanismSummary": "Physiological models note shared paracellular/renal divalent handling and calcium-sensing receptor (CaSR) signaling when single calcium boluses exceed 500 mg, though moderate physiological Ca:Mg combinations generally co-absorb well in humans.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Physiological renal/intestinal transport hypothesis without strong human malabsorption RCT."
+          },
+          "separationHours": 2,
+          "citationTitle": ""
+        }
+      ],
+      "synergies": [
+        {
+          "partnerIngredientId": "vitamin-d3",
+          "mechanismSummary": "Calcitriol supports active duodenal calcium transport when oral calcium intake is suboptimal.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Canonical endocrine calcium-absorption mechanism."
+          },
+          "citationTitle": ""
+        }
+      ],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "choline",
+      "displayName": "Choline",
+      "category": "Vitamin",
+      "standardUnit": "mg",
+      "nihRda": 550,
+      "nihUl": 3500,
+      "ulAge51Plus": null,
+      "ulBasis": "total_food_and_supplement",
+      "ulSourceUrl": "https://ods.od.nih.gov/factsheets/Choline-HealthProfessional/",
+      "referenceCeiling": null,
+      "ulWarningNote": "Adult IOM Tolerable Upper Intake Level is 3,500 mg/day due to fishy body odor (bacterial trimethylamine excretion), sweating, GI distress, and hypotension.",
+      "ulPubmedId": "40362867",
+      "ulCitationTitle": "Choline in Pregnancy and Lactation: Essential Knowledge for Clinical Practice.",
+      "solubility": "water",
+      "preferredSlot": "morning_fasted",
+      "dsldOnMarketLabelCount": 6231,
+      "dsldMedianDose": 50,
+      "commonForms": [
+        {
+          "name": "Phosphatidylcholine (Sunflower/Soy Lecithin)",
+          "quality": "preferred",
+          "note": "Absorbed intact via lymphatic chylomicrons without generating sharp spikes in colonic TMA/TMAO."
+        },
+        {
+          "name": "CDP-Choline (Citicoline)",
+          "quality": "preferred",
+          "note": "Supplies both choline and cytidine/uridine for neuronal membrane phospholipid synthesis with lower TMAO conversion."
+        },
+        {
+          "name": "Choline Bitartrate / Choline Chloride",
+          "quality": "inferior",
+          "note": "Unesterified water-soluble salt heavily fermented by colonic bacteria into TMA and hepatic TMAO."
+        }
+      ],
+      "antagonists": [],
+      "synergies": [],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "chromium",
+      "displayName": "Chromium",
+      "category": "Mineral",
+      "standardUnit": "mcg",
+      "nihRda": 35,
+      "nihUl": null,
+      "ulAge51Plus": null,
+      "ulBasis": null,
+      "ulSourceUrl": null,
+      "referenceCeiling": {
+        "value": 1000,
+        "unit": "mcg",
+        "basis": "Clinical Trial Range Flag (Not an NIH UL): US IOM concluded evidence was insufficient to set an adult UL for trivalent Cr(III); RCTs test 200–1,000 mcg/day Cr(III), while hexavalent Cr(VI) is a distinct environmental toxicant."
+      },
+      "ulWarningNote": "No statutory US NIH UL exists for trivalent chromium Cr(III); human glycemic RCTs typically study 50–1,000 mcg/day, distinct from hazardous environmental hexavalent Cr(VI).",
+      "ulPubmedId": "26231506",
+      "ulCitationTitle": "Oral Chromium Exposure and Toxicity.",
+      "solubility": "chelated",
+      "preferredSlot": "evening_meal",
+      "dsldOnMarketLabelCount": 8117,
+      "dsldMedianDose": 100,
+      "commonForms": [
+        {
+          "name": "Chromium Picolinate",
+          "quality": "preferred",
+          "note": "Lipophilic picolinate chelate with the strongest clinical trial evidence for glycemic insulin sensitivity."
+        },
+        {
+          "name": "Chromium Chloride",
+          "quality": "inferior",
+          "note": "Inorganic salt with <0.5% fractional intestinal absorption."
+        }
+      ],
+      "antagonists": [],
+      "synergies": [
+        {
+          "partnerIngredientId": "berberine",
+          "mechanismSummary": "Combined berberine, mulberry extract, and chromium picolinate improved OGTT-derived Matsuda insulin sensitivity and BMI in a 12-week human RCT (`42738972`), though single-agent arms were not tested.",
+          "pubmedId": "42738972",
+          "evidence": {
+            "pmid": "42738972",
+            "level": "human_rct",
+            "supports": "direct",
+            "note": "12-week placebo-controlled RCT of berberine + chromium picolinate combination."
+          },
+          "citationTitle": "Effects of Berberine, White Mulberry Leaf Extract and Chromium Picolinate on Body Composition and Insulin Resistance in Adults with Obesity: A Randomized Controlled Trial."
+        },
+        {
+          "partnerIngredientId": "biotin",
+          "mechanismSummary": "4-week double-blind placebo-controlled RCT in type 2 diabetes patients (`17496732`, n=36) found chromium picolinate plus biotin significantly improved atherogenic index of plasma (AIP) and 1h/2h OGTT glucose excursions vs placebo.",
+          "pubmedId": "17496732",
+          "evidence": {
+            "pmid": "17496732",
+            "level": "human_rct",
+            "supports": "direct",
+            "note": "Randomized controlled trial demonstrating metabolic/lipid benefits of chromium picolinate + biotin combination."
+          },
+          "citationTitle": "Chromium picolinate and biotin combination reduces atherogenic index of plasma in patients with type 2 diabetes mellitus: a placebo-controlled, double-blinded, randomized clinical trial."
+        }
+      ],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "copper",
+      "displayName": "Copper",
+      "category": "Mineral",
+      "standardUnit": "mg",
+      "nihRda": 0.9,
+      "nihUl": 10,
+      "ulAge51Plus": null,
+      "ulBasis": "total_food_and_supplement",
+      "ulSourceUrl": "https://ods.od.nih.gov/factsheets/Copper-HealthProfessional/",
+      "referenceCeiling": null,
+      "ulWarningNote": "Total daily copper intake (food + water + supplements) exceeding the 10 mg/day adult NIH UL increases risks of acute gastrointestinal distress and progressive hepatocellular toxicity.",
+      "ulPubmedId": "38959622",
+      "ulCitationTitle": "Deadly excess copper.",
+      "solubility": "chelated",
+      "preferredSlot": "midday_fat_meal",
+      "dsldOnMarketLabelCount": 6818,
+      "dsldMedianDose": 1,
+      "commonForms": [
+        {
+          "name": "Copper Bisglycinate",
+          "quality": "preferred",
+          "note": "Stable amino acid chelate that avoids gastric mucosa irritation."
+        },
+        {
+          "name": "Copper Sebacate / Citrate",
+          "quality": "ok",
+          "note": "Organic copper salt with reliable duodenal absorption."
+        },
+        {
+          "name": "Cupric Oxide",
+          "quality": "inferior",
+          "note": "Biologically unavailable in human gastrointestinal studies; Passes through unabsorbed."
+        }
+      ],
+      "antagonists": [
+        {
+          "targetIngredientId": "zinc",
+          "conditionType": "total_daily_ratio",
+          "recommendedRatioText": "Evaluate total copper intake from food, multivitamins, and supplements alongside chronic zinc exposure (>=30 mg/day) and relevant lab markers with a clinician rather than relying on meal separation or automatic standalone copper.",
+          "severity": "high_antagonism",
+          "title": "Chronic Excess Zinc Blocks Copper Bioavailability",
+          "mechanismSummary": "Unbalanced high-dose zinc supplementation (>30–40 mg/day without adequate total copper intake) upregulates enterocyte metallothionein for days, irreversibly binding copper inside shedding enterocytes and risking hypocupremia, anemia, and myeloneuropathy. Spacing doses by 2 hours does not bypass this cumulative mucosal blockade.",
+          "pubmedId": "3365292",
+          "evidence": {
+            "pmid": "3365292",
+            "level": "human_rct",
+            "supports": "direct",
+            "note": "Double-blind cross-over trial showing zinc reduced ceruloplasmin ferroxidase and Cu/Zn-SOD copper status markers."
+          },
+          "separationHours": 0,
+          "citationTitle": "The effect of zinc supplements on lipoproteins and copper status."
+        },
+        {
+          "targetIngredientId": "molybdenum",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Unlikely at typical 45–250 mcg multivitamin doses; monitor copper only under pharmacologic molybdenum regimens.",
+          "severity": "moderate_competition",
+          "title": "Theoretical Thiomolybdate Copper Complexation (Ruminant Model)",
+          "mechanismSummary": "High-dose tetrathiomolybdate chelates copper clinically in Wilson disease, and high dietary molybdenum depletes copper in ruminants; however, dietary supplement microgram doses of molybdenum (45–500 mcg/day) lack verified human copper-depletion trial evidence.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Observed clinically with pharmacologic tetrathiomolybdate and ruminant feeds; unverified at human microgram dietary supplement doses."
+          },
+          "separationHours": 2,
+          "citationTitle": ""
+        },
+        {
+          "targetIngredientId": "vitamin-c",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Optional: space gram-level ascorbic acid (>1,000 mg) from standalone copper repletion doses if treating low copper.",
+          "severity": "moderate_competition",
+          "title": "Proposed High-Dose Ascorbate Cupric Reduction (Unverified in Humans)",
+          "mechanismSummary": "Mechanistic hypotheses suggest gram-scale ascorbic acid reduces cupric (Cu2+) to cuprous (Cu1+) ions in the gut lumen, though controlled human trials at standard supplemental doses have not established clinical copper deficiency.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Luminal redox hypothesis without human clinical depletion trial proof."
+          },
+          "separationHours": 2,
+          "citationTitle": ""
+        },
+        {
+          "targetIngredientId": "nac",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "If repletion of low serum copper is critical, consider taking therapeutic copper separately from multi-gram NAC.",
+          "severity": "moderate_competition",
+          "title": "Proposed Thiol Chelation of Trace Copper by Multi-Gram NAC",
+          "mechanismSummary": "Free sulfhydryl (-SH) groups on oral N-acetylcysteine could theoretically coordinate divalent trace minerals in concentrated solutions, though clinically meaningful copper depletion in healthy humans at typical oral NAC doses lacks RCT confirmation.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Preclinical thiol coordination hypothesis without human mineral-absorption RCT data."
+          },
+          "separationHours": 2,
+          "citationTitle": ""
+        }
+      ],
+      "synergies": [
+        {
+          "partnerIngredientId": "iron",
+          "mechanismSummary": "Copper is required for ferroxidases (ceruloplasmin and hephaestin) that oxidize ferrous iron for transferrin transport and erythropoiesis (`29959467`); copper deficiency mimics refractory microcytic anemia.",
+          "pubmedId": "29959467",
+          "evidence": {
+            "pmid": "29959467",
+            "level": "review",
+            "supports": "partial",
+            "note": "Clinical review of copper deficiency anemia explaining copper dependence in iron oxidation and hemoglobin synthesis."
+          },
+          "citationTitle": "Copper deficiency anemia: review article."
+        }
+      ],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "coq10",
+      "displayName": "CoQ10 (Coenzyme Q10)",
+      "category": "LongevityCompound",
+      "standardUnit": "mg",
+      "nihRda": null,
+      "nihUl": null,
+      "ulAge51Plus": null,
+      "ulBasis": null,
+      "ulSourceUrl": null,
+      "referenceCeiling": {
+        "value": 1200,
+        "unit": "mg",
+        "basis": "Clinical Trial Ceiling (Not an NIH UL): No NIH UL exists. Clinical trials have evaluated CoQ10 up to 1,200 mg/day, while most cardiovascular studies use 100–300 mg/day."
+      },
+      "ulWarningNote": "No NIH UL exists; clinical trials have administered up to 1,200 mg/day without major toxicity, though warfarin antagonism and mild GI symptoms can occur.",
+      "ulPubmedId": "39462324",
+      "ulCitationTitle": "Efficacy and safety of coenzyme Q10 in heart failure: a meta-analysis of randomized controlled trials.",
+      "solubility": "fat",
+      "preferredSlot": "midday_fat_meal",
+      "dsldOnMarketLabelCount": 1871,
+      "dsldMedianDose": 100,
+      "commonForms": [
+        {
+          "name": "Ubiquinol (Kaneka QH Softgel)",
+          "quality": "preferred",
+          "note": "Reduced active antioxidant form; achieves higher peak plasma CoQ10 in adults over age 40."
+        },
+        {
+          "name": "Solubilized Ubiquinone (Crystal-Free Oil)",
+          "quality": "preferred",
+          "note": "Thermally solubilized ubiquinone in lipid carrier prevents intestinal recrystallization."
+        },
+        {
+          "name": "Dry Powder Crystalline Ubiquinone",
+          "quality": "inferior",
+          "note": "High molecular weight (863 g/mol) and lipophilicity result in <2% absorption when taken as a dry capsule without fat."
+        }
+      ],
+      "antagonists": [],
+      "synergies": [],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "creatine",
+      "displayName": "Creatine",
+      "category": "AminoAcid",
+      "standardUnit": "mg",
+      "nihRda": null,
+      "nihUl": null,
+      "ulAge51Plus": null,
+      "ulBasis": null,
+      "ulSourceUrl": null,
+      "referenceCeiling": {
+        "value": 10000,
+        "unit": "mg",
+        "basis": "ISSN Consensus Maintenance Flag (Not an NIH UL): No NIH UL exists. Standard maintenance dosing is 3,000–5,000 mg/day (with 10,000 mg/day capturing multi-product pre-workout stacking). Creatine raises serum creatinine passively via non-enzymatic turnover without reducing GFR in healthy kidneys."
+      },
+      "ulWarningNote": "No NIH UL exists. Standard maintenance is 3–5 g/day; meta-analysis confirms modest creatinine elevation reflects creatine turnover rather than GFR decline in healthy adults, though pre-existing CKD warrants physician oversight.",
+      "ulPubmedId": "41199218",
+      "ulCitationTitle": "Effect of creatine supplementation on kidney function: a systematic review and meta-analysis.",
+      "solubility": "water",
+      "preferredSlot": "morning_fasted",
+      "dsldOnMarketLabelCount": 2281,
+      "dsldMedianDose": 2500,
+      "commonForms": [
+        {
+          "name": "Micronized Creatine Monohydrate (Creapure)",
+          "quality": "preferred",
+          "note": ">99% bioavailability with extensive randomized trial validation for skeletal muscle and brain phosphocreatine stores."
+        },
+        {
+          "name": "Liquid Creatine / Creatine Ethyl Ester",
+          "quality": "inferior",
+          "note": "Rapidly degrades into biologically inactive creatinine in acidic gastric fluid."
+        }
+      ],
+      "antagonists": [],
+      "synergies": [],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "curcumin",
+      "displayName": "Curcumin",
+      "category": "Botanical",
+      "standardUnit": "mg",
+      "nihRda": null,
+      "nihUl": null,
+      "ulAge51Plus": null,
+      "ulBasis": null,
+      "ulSourceUrl": null,
+      "referenceCeiling": {
+        "value": 2000,
+        "unit": "mg",
+        "basis": "USP / Clinical Trial Ceiling (Not an NIH UL): No NIH UL exists. While human trials test up to ~2,000 mg/day, USP documented rare idiosyncratic liver injury cases, often involving enhanced-bioavailability or piperine co-formulated products."
+      },
+      "ulWarningNote": "No NIH UL exists. Enhanced-bioavailability curcuminoids rarely trigger idiosyncratic hepatotoxicity after 1–4 months; discontinue immediately if jaundice, dark urine, or right upper-quadrant pain develops.",
+      "ulPubmedId": "42364655",
+      "ulCitationTitle": "Rarely reported cases of hepatotoxicity associated with turmeric- and curcuminoid-containing dietary supplements: a comprehensive review by USP.",
+      "solubility": "fat",
+      "preferredSlot": "midday_fat_meal",
+      "dsldOnMarketLabelCount": 2515,
+      "dsldMedianDose": 200,
+      "commonForms": [
+        {
+          "name": "Curcumin Phytosome (Meriva / Phosphatidylcholine)",
+          "quality": "preferred",
+          "note": "29x higher humanoid curcuminoid absorption without inhibiting hepatic CYP3A4 via piperine."
+        },
+        {
+          "name": "Curcumin + Piperine (BioPerine)",
+          "quality": "ok",
+          "note": "Piperine blocks intestinal glucuronidation (20x AUC increase) but alters metabolism of concurrent medications."
+        },
+        {
+          "name": "Unformulated 95% Curcuminoid Powder",
+          "quality": "inferior",
+          "note": "<1% oral bioavailability due to hydrophobicity and rapid intestinal UDP-glucuronosyltransferase conjugation."
+        }
+      ],
+      "antagonists": [
+        {
+          "targetIngredientId": "iron",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Space iron repletion doses away from meal-dosed curcumin supplements if treating low ferritin.",
+          "severity": "moderate_competition",
+          "title": "Proposed Beta-Diketone Iron Chelation (Preclinical/Case Signal)",
+          "mechanismSummary": "Curcumin binds iron in cellular models and rare case reports describe lowered iron parameters with heavy turmeric/curcumin intake, though controlled absorption RCTs alongside oral iron supplements are lacking.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Preclinical iron-chelation hypothesis and rare case reports; no direct human iron-absorption RCT verified."
+          },
+          "separationHours": 3,
+          "citationTitle": ""
+        }
+      ],
+      "synergies": [],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "folate",
+      "displayName": "Folate",
+      "category": "Vitamin",
+      "standardUnit": "mcg",
+      "nihRda": 400,
+      "nihUl": 1000,
+      "ulAge51Plus": null,
+      "ulBasis": "supplement_only",
+      "ulSourceUrl": "https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/",
+      "referenceCeiling": null,
+      "ulWarningNote": "The 1,000 mcg DFE/day NIH UL applies ONLY to synthetic folic acid from fortified foods and supplements (not L-methylfolate / 5-MTHF or food folate) because high folic acid can hematologically mask underlying vitamin B12 deficiency neuropathy.",
+      "ulPubmedId": "38987872",
+      "ulCitationTitle": "Excess Folic Acid and Vitamin B12 Deficiency: Clinical Implications?",
+      "solubility": "water",
+      "preferredSlot": "morning_fasted",
+      "dsldOnMarketLabelCount": 11753,
+      "dsldMedianDose": 400,
+      "commonForms": [
+        {
+          "name": "L-5-Methyltetrahydrofolate (5-MTHF)",
+          "quality": "preferred",
+          "note": "Active circulating folate form; bypasses MTHFR C677T/A1298C polymorphisms and does not produce unmetabolized folic acid."
+        },
+        {
+          "name": "Calcium Folinate (Folinic Acid)",
+          "quality": "preferred",
+          "note": "Non-methylated reduced folate ideal for individuals sensitive to methyl donors."
+        },
+        {
+          "name": "Folic Acid (Pteroylmonoglutamic Acid)",
+          "quality": "inferior",
+          "note": "Synthetic oxidized compound requiring slow hepatic DHFR reduction; >400 mcg bolus causes circulating UMFA."
+        }
+      ],
+      "antagonists": [],
+      "synergies": [
+        {
+          "partnerIngredientId": "vitamin-b12",
+          "mechanismSummary": "Individual-patient meta-analysis of 12 RCTs (`11339443`, n=1,114) showed folic acid lowered blood homocysteine by ~25% (P<0.001) and adding ~0.5 mg/day vitamin B12 provided an additional 7% reduction.",
+          "pubmedId": "11339443",
+          "evidence": {
+            "pmid": "11339443",
+            "level": "human_rct",
+            "supports": "direct",
+            "note": "12-RCT meta-analysis establishing homocysteine-lowering synergy of folate plus vitamin B12."
+          },
+          "citationTitle": "Lowering blood homocysteine with folic acid-based supplements: meta-analysis of randomised trials."
+        },
+        {
+          "partnerIngredientId": "vitamin-b2",
+          "mechanismSummary": "Riboflavin provides the FAD prosthetic cofactor for MTHFR, which generates 5-MTHF required in one-carbon homocysteine metabolism (`25815319`).",
+          "pubmedId": "25815319",
+          "evidence": {
+            "pmid": "25815319",
+            "level": "review",
+            "supports": "partial",
+            "note": "Review detailing flavoenzyme MTHFR C677T riboflavin cofactor and folate/homocysteine interplay."
+          },
+          "citationTitle": "Vitamin supplementation as possible prophylactic treatment against migraine with aura and menstrual migraine."
+        }
+      ],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "glycine",
+      "displayName": "Glycine",
+      "category": "AminoAcid",
+      "standardUnit": "mg",
+      "nihRda": null,
+      "nihUl": null,
+      "ulAge51Plus": null,
+      "ulBasis": null,
+      "ulSourceUrl": null,
+      "referenceCeiling": {
+        "value": 15000,
+        "unit": "mg",
+        "basis": "StackBiomed High-Dose Reference Flag (Not an NIH UL): No NIH UL exists. Sleep studies commonly test 3,000 mg/day before bed while GlyNAC trials evaluate multi-gram regimens; systematic review highlights small short-duration human studies."
+      },
+      "ulWarningNote": "No NIH UL exists. Typical sleep protocols use 3,000 mg/day; long-term high-dose adult trial data remain limited across healthy populations.",
+      "ulPubmedId": "35975308",
+      "ulCitationTitle": "Supplementing Glycine and N-Acetylcysteine (GlyNAC) in Older Adults Improves Glutathione Deficiency, Oxidative Stress, Mitochondrial Dysfunction, Inflammation, Physical Function, and Aging Hallmarks: A Randomized Clinical Trial.",
+      "solubility": "water",
+      "preferredSlot": "pre_bed",
+      "dsldOnMarketLabelCount": 1670,
+      "dsldMedianDose": 313,
+      "commonForms": [
+        {
+          "name": "Crystalline Free-Form Glycine Powder",
+          "quality": "preferred",
+          "note": "Naturally sweet water-soluble amino acid that lowers core body temperature via peripheral vasodilation before sleep."
+        }
+      ],
+      "antagonists": [],
+      "synergies": [
+        {
+          "partnerIngredientId": "nac",
+          "mechanismSummary": "16-week placebo-controlled GlyNAC RCT (`35975308`) showed co-administering glycine and NAC corrected GSH deficiency and improved aging hallmarks and insulin sensitivity markers in older adults.",
+          "pubmedId": "35975308",
+          "evidence": {
+            "pmid": "35975308",
+            "level": "human_rct",
+            "supports": "direct",
+            "note": "16-week GlyNAC randomized controlled clinical trial."
+          },
+          "citationTitle": "Supplementing Glycine and N-Acetylcysteine (GlyNAC) in Older Adults Improves Glutathione Deficiency, Oxidative Stress, Mitochondrial Dysfunction, Inflammation, Physical Function, and Aging Hallmarks: A Randomized Clinical Trial."
+        }
+      ],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "iodine",
+      "displayName": "Iodine",
+      "category": "Mineral",
+      "standardUnit": "mcg",
+      "nihRda": 150,
+      "nihUl": 1100,
+      "ulAge51Plus": null,
+      "ulBasis": "total_food_and_supplement",
+      "ulSourceUrl": "https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional/",
+      "referenceCeiling": null,
+      "ulWarningNote": "Acute or sustained iodine excess above the 1,100 mcg/day adult NIH UL can precipitate hypothyroidism (Wolff-Chaikoff failure) or iodine-induced hyperthyroidism (Jod-Basedow) in susceptible glands.",
+      "ulPubmedId": "30891786",
+      "ulCitationTitle": "Excess iodine intake: sources, assessment, and effects on thyroid function.",
+      "solubility": "water",
+      "preferredSlot": "morning_fasted",
+      "dsldOnMarketLabelCount": 6721,
+      "dsldMedianDose": 150,
+      "commonForms": [
+        {
+          "name": "Potassium Iodide (Standardized)",
+          "quality": "preferred",
+          "note": "Precise microgram dosing with nearly 100% absorption via the sodium-iodide symporter (NIS)."
+        },
+        {
+          "name": "Kelp Extract (Unstandardized)",
+          "quality": "inferior",
+          "note": "Wild seaweed powders frequently vary 5-to-10x in actual iodine content and may carry inorganic arsenic."
+        }
+      ],
+      "antagonists": [],
+      "synergies": [
+        {
+          "partnerIngredientId": "selenium",
+          "mechanismSummary": "Thyroid follicles require selenium-dependent peroxidases to neutralize H2O2 generated during thyroperoxidase-mediated iodine organification and deiodinases to convert T4 to T3 (`36834802`).",
+          "pubmedId": "36834802",
+          "evidence": {
+            "pmid": "36834802",
+            "level": "review",
+            "supports": "partial",
+            "note": "Thyroidal selenium-iodine-iron axis review."
+          },
+          "citationTitle": "Selenium, Iodine and Iron-Essential Trace Elements for Thyroid Hormone Synthesis and Metabolism."
+        }
+      ],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "iron",
+      "displayName": "Iron",
+      "category": "Mineral",
+      "standardUnit": "mg",
+      "nihRda": 18,
+      "nihUl": 45,
+      "ulAge51Plus": null,
+      "ulBasis": "total_food_and_supplement",
+      "ulSourceUrl": "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/",
+      "referenceCeiling": null,
+      "ulWarningNote": "Elemental iron above the 45 mg/day adult NIH UL causes dose-limiting GI mucosal distress (OR 2.32 for ferrous sulfate GI adverse events) and risks organ iron overload in replete individuals or hereditary hemochromatosis.",
+      "ulPubmedId": "25700159",
+      "ulCitationTitle": "Ferrous sulfate supplementation causes significant gastrointestinal side-effects in adults: a systematic review and meta-analysis.",
+      "solubility": "chelated",
+      "preferredSlot": "morning_fasted",
+      "dsldOnMarketLabelCount": 8779,
+      "dsldMedianDose": 5,
+      "commonForms": [
+        {
+          "name": "Ferrous Bisglycinate (Ferrochel)",
+          "quality": "preferred",
+          "note": "2-to-4x higher bioavailability than ferrous sulfate with 70% fewer gastrointestinal side effects."
+        },
+        {
+          "name": "Ferric Pyrophosphate (Liposomal)",
+          "quality": "ok",
+          "note": "Microencapsulated form with good gastric tolerability."
+        },
+        {
+          "name": "Ferrous Sulfate",
+          "quality": "inferior",
+          "note": "Unchelated inorganic salt that oxidizes in the gut lumen, causing nausea, constipation, and dark stools."
+        }
+      ],
+      "antagonists": [
+        {
+          "targetIngredientId": "calcium",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Separate therapeutic iron supplements from high-dose (>=300–500 mg) calcium boluses or dairy-heavy meals by ~2–3 hours when correcting active iron deficiency.",
+          "severity": "moderate_competition",
+          "title": "Acute Calcium Suppression of Basolateral Ferroportin Iron Efflux",
+          "mechanismSummary": "Short-term single-meal studies show bolus calcium can acutely inhibit iron transport—mechanistically linked in human intestinal Caco-2 monolayers to transient basolateral ferroportin (FPN) membrane depletion at 1.5 hours followed by compensatory rebound at 4 hours (not DMT1 internalization). However, long-term human calcium supplementation trials generally show minimal impact on iron status.",
+          "pubmedId": "21462112",
+          "evidence": {
+            "pmid": "21462112",
+            "level": "review",
+            "supports": "partial",
+            "note": "Review and mechanistic study demonstrating acute Caco-2 FPN decrease at 1.5h with 4h adaptation and contrasting short-term meal effects against null long-term human status trials."
+          },
+          "separationHours": 2,
+          "citationTitle": "Calcium and iron absorption--mechanisms and public health relevance."
+        },
+        {
+          "targetIngredientId": "zinc",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Take morning therapeutic iron separately from evening standalone zinc by 2+ hours.",
+          "severity": "moderate_competition",
+          "title": "Simultaneous Iron Impairs Zinc Absorption in Human Ileostomy Trials",
+          "mechanismSummary": "Human stable-isotope ileostomy trials demonstrated that 100–400 mg oral ferrous iron reduced concurrent true zinc absorption from 44% to 23–26% (P < 0.05) without impairing copper uptake.",
+          "pubmedId": "14594790",
+          "evidence": {
+            "pmid": "14594790",
+            "level": "human_rct",
+            "supports": "direct",
+            "note": "Randomized crossover ileostomy stable-isotope study quantifying acute human iron-on-zinc absorption reduction."
+          },
+          "separationHours": 2,
+          "citationTitle": "Iron supplements inhibit zinc but not copper absorption in vivo in ileostomy subjects."
+        },
+        {
+          "targetIngredientId": "magnesium",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Take non-heme iron in the morning (with vitamin C if tolerated) and reserve magnesium for the evening.",
+          "severity": "moderate_competition",
+          "title": "Theoretical Alkaline Salt / Divalent Competition With Non-Heme Iron",
+          "mechanismSummary": "Basic magnesium salts (especially hydroxide/carbonate/oxide) can elevate gastric pH theoretically reducing ferric-to-ferrous iron solubility, though no dedicated human RCT confirms clinically meaningful anemia impairment with standard Mg+Fe supplements.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Gastric pH and divalent competition hypothesis without direct human supplement RCT verification."
+          },
+          "separationHours": 2,
+          "citationTitle": ""
+        },
+        {
+          "targetIngredientId": "alpha-lipoic-acid",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Separate fasted therapeutic iron from alpha-lipoic acid by ~2 hours as a simple precaution.",
+          "severity": "moderate_competition",
+          "title": "Proposed Luminal Chelation by Alpha-Lipoic Acid Dithiol Ring",
+          "mechanismSummary": "Dihydrolipoic/lipoic acid coordinates transition metals in vitro, raising a theoretical possibility of luminal iron binding in fasted co-ingestion, though human clinical iron-absorption trials are lacking.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Preclinical metal-coordination hypothesis without human pharmacokinetic RCT evidence."
+          },
+          "separationHours": 2,
+          "citationTitle": ""
+        },
+        {
+          "targetIngredientId": "curcumin",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Keep therapeutic iron morning-dosed apart from meal-dosed curcumin supplements if serum ferritin is low.",
+          "severity": "moderate_competition",
+          "title": "Proposed Curcuminoid Iron Chelation & Hepcidin Modulation (Preclinical)",
+          "mechanismSummary": "Preclinical models and rare clinical case reports suggest the beta-diketone moiety of curcuminoids chelates iron and alters iron-regulatory proteins, though quantitative randomized human trials establishing absorption cutoffs with co-ingested iron supplements are absent.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Preclinical chelation/animal-model hypothesis and rare case reports; no direct human iron-absorption RCT verified."
+          },
+          "separationHours": 3,
+          "citationTitle": ""
+        },
+        {
+          "targetIngredientId": "quercetin",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Take morning iron on an empty stomach separately from meal-dosed quercetin formulas.",
+          "severity": "moderate_competition",
+          "title": "Proposed Polyphenol Chelation of Luminal Non-Heme Iron",
+          "mechanismSummary": "Flavonoid catechol structures like quercetin chelate non-heme iron in intestinal cell models; however, isolated supplement RCTs quantifying exact percent reduction against oral ferrous bisglycinate in humans remain limited.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Cell/polyphenol chelation hypothesis derived from tea/flavonoid physiology; direct human supplement RCT lacking."
+          },
+          "separationHours": 3,
+          "citationTitle": ""
+        }
+      ],
+      "synergies": [
+        {
+          "partnerIngredientId": "vitamin-c",
+          "mechanismSummary": "Ascorbic acid reduces insoluble ferric (Fe3+) to ferrous (Fe2+) iron and maintains soluble chelation in the proximal duodenum, markedly increasing non-heme iron absorption (`2507689`).",
+          "pubmedId": "2507689",
+          "evidence": {
+            "pmid": "2507689",
+            "level": "review",
+            "supports": "partial",
+            "note": "Foundational mechanistic and human bioavailability review of ascorbic acid enhancing non-heme iron absorption."
+          },
+          "citationTitle": "The role of vitamin C in iron absorption."
+        },
+        {
+          "partnerIngredientId": "copper",
+          "mechanismSummary": "Copper-dependent ferroxidases (ceruloplasmin/hephaestin) oxidize ferrous iron onto transferrin for marrow hemoglobin synthesis (`29959467`).",
+          "pubmedId": "29959467",
+          "evidence": {
+            "pmid": "29959467",
+            "level": "review",
+            "supports": "partial",
+            "note": "Clinical review explaining copper-dependent iron oxidation and hematological synergy."
+          },
+          "citationTitle": "Copper deficiency anemia: review article."
+        }
+      ],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "l-theanine",
+      "displayName": "L-Theanine",
+      "category": "AminoAcid",
+      "standardUnit": "mg",
+      "nihRda": null,
+      "nihUl": null,
+      "ulAge51Plus": null,
+      "ulBasis": null,
+      "ulSourceUrl": null,
+      "referenceCeiling": {
+        "value": 1200,
+        "unit": "mg",
+        "basis": "StackBiomed Reference Flag (Not an NIH UL): No NIH UL exists. Human RCTs typically administer 100–400 mg/day cleanly without clinical chemistry toxicity (`38758503`); 1,200 mg/day serves only as an internal redundancy flag."
+      },
+      "ulWarningNote": "No NIH UL exists. Human stress trials at 400 mg/day show favorable short-term safety without laboratory toxicity; multi-formula stacking above 1,200 mg/day offers no proven benefit.",
+      "ulPubmedId": "38758503",
+      "ulCitationTitle": "Safety and Efficacy of AlphaWave ® L-Theanine Supplementation for 28 Days in Healthy Adults with Moderate Stress: A Randomized, Double-Blind, Placebo-Controlled Trial.",
+      "solubility": "water",
+      "preferredSlot": "morning_fasted",
+      "dsldOnMarketLabelCount": 2074,
+      "dsldMedianDose": 125,
+      "commonForms": [
+        {
+          "name": "Enzymatically Synthesized L-Theanine (Suntheanine)",
+          "quality": "preferred",
+          "note": "100% pure L-isomer without synthetic D-theanine enantiomer contamination."
+        },
+        {
+          "name": "Racemic D,L-Theanine",
+          "quality": "inferior",
+          "note": "D-theanine competitively inhibits intestinal absorption and renal reabsorption of active L-theanine."
+        }
+      ],
+      "antagonists": [],
+      "synergies": [],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "magnesium",
+      "displayName": "Magnesium",
+      "category": "Mineral",
+      "standardUnit": "mg",
+      "nihRda": 420,
+      "nihUl": 350,
+      "ulAge51Plus": null,
+      "ulBasis": "supplement_only",
+      "ulSourceUrl": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/",
+      "referenceCeiling": null,
+      "ulWarningNote": "The 350 mg/day adult NIH/IOM UL applies strictly to supplemental magnesium (excluding food intake), established using mild transient osmotic diarrhea as the critical endpoint; recent reviews note higher tolerances in several chelated-magnesium RCTs.",
+      "ulPubmedId": "37487817",
+      "ulCitationTitle": "Perspective: Call for Re-evaluation of the Tolerable Upper Intake Level for Magnesium Supplementation in Adults.",
+      "solubility": "chelated",
+      "preferredSlot": "pre_bed",
+      "dsldOnMarketLabelCount": 14979,
+      "dsldMedianDose": 91,
+      "commonForms": [
+        {
+          "name": "Magnesium Bisglycinate",
+          "quality": "preferred",
+          "note": "Chelated to two glycine molecules; absorbed via dipeptide channels with minimal GI laxative effect."
+        },
+        {
+          "name": "Magnesium L-Threonate",
+          "quality": "preferred",
+          "note": "Crosses blood-brain barrier efficiently; lower elemental payload (~144 mg per 2,000 mg Magtein)."
+        },
+        {
+          "name": "Magnesium Citrate",
+          "quality": "ok",
+          "note": "Good fractional bioavailability (~25-30%) but draws water into the bowel at higher bolus doses."
+        },
+        {
+          "name": "Magnesium Oxide",
+          "quality": "inferior",
+          "note": "High elemental weight by mass (~60%) but poor aqueous solubility and ~4% fractional absorption."
+        }
+      ],
+      "antagonists": [
+        {
+          "targetIngredientId": "calcium",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Consider splitting large calcium doses earlier in the day and taking magnesium in the evening.",
+          "severity": "moderate_competition",
+          "title": "Proposed High-Bolus Divalent Transport Competition",
+          "mechanismSummary": "At very high single-meal boluses (>=500 mg calcium), shared divalent intestinal/renal CaSR kinetics may modestly compete, although clinical malabsorption at standard supplemental doses is unproven.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Physiological cation competition hypothesis."
+          },
+          "separationHours": 2,
+          "citationTitle": ""
+        },
+        {
+          "targetIngredientId": "iron",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Take iron in the morning and magnesium at dinner or pre-bed.",
+          "severity": "moderate_competition",
+          "title": "Theoretical Alkaline Salt / Divalent Competition With Iron",
+          "mechanismSummary": "Basic magnesium salts can buffer gastric acidity slightly and share divalent luminal space, though controlled human trials demonstrating clinically relevant iron-status drop from magnesium chelates are absent.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Gastric pH / luminal competition hypothesis without human RCT confirmation."
+          },
+          "separationHours": 2,
+          "citationTitle": ""
+        }
+      ],
+      "synergies": [
+        {
+          "partnerIngredientId": "vitamin-d3",
+          "mechanismSummary": "Randomized double-blind controlled trial (`35576873`) found combined magnesium glycinate (360 mg) + vitamin D3 (1,000 IU) produced greater increases in serum 25(OH)D than D3 alone; magnesium also acts as enzymatic cofactor for hepatic/renal vitamin D hydroxylases (`29480918`).",
+          "pubmedId": "35576873",
+          "evidence": {
+            "pmid": "35576873",
+            "level": "human_rct",
+            "supports": "direct",
+            "note": "12-week double-blind RCT showing Mg+D3 raised serum 25(OH)D more effectively than D3 alone in overweight/obese adults."
+          },
+          "citationTitle": "The effect of combined magnesium and vitamin D supplementation on vitamin D status, systemic inflammation, and blood pressure: A randomized double-blinded controlled trial."
+        },
+        {
+          "partnerIngredientId": "vitamin-b6",
+          "mechanismSummary": "In a Phase IV randomized trial (`30562392`, n=264 low-magnesemia adults), Mg alone and Mg+B6 reduced overall DASS-42 stress similarly at Week 8 (P>0.05 overall), while a pre-planned subgroup with severe stress (n=162) showed 24% greater score reduction with Mg+B6 (P=0.0203).",
+          "pubmedId": "30562392",
+          "evidence": {
+            "pmid": "30562392",
+            "level": "human_rct",
+            "supports": "direct",
+            "note": "Phase IV randomized trial (EudraCT 2015-003749-24) evaluating Mg vs Mg+vitamin B6 on stress."
+          },
+          "citationTitle": "Superiority of magnesium and vitamin B6 over magnesium alone on severe stress in healthy adults with low magnesemia: A randomized, single-blind clinical trial."
+        },
+        {
+          "partnerIngredientId": "boron",
+          "mechanismSummary": "Nutrition reviews (`26770156`) report supplemental boron (~3 mg/day) improves magnesium retention and beneficially supports steroid/vitamin D bone metabolism.",
+          "pubmedId": "26770156",
+          "evidence": {
+            "pmid": "26770156",
+            "level": "review",
+            "supports": "partial",
+            "note": "Review summarizing human magnesium conservation and bone metabolism effects of low-dose boron."
+          },
+          "citationTitle": "Nothing Boring About Boron."
+        },
+        {
+          "partnerIngredientId": "potassium",
+          "mechanismSummary": "Textbook cellular electrophysiology establishes intracellular Mg2+ as an obligate cofactor for Na+/K+-ATPase and renal potassium conservation.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Established cellular physiology / biochemical ATPase cofactor mechanism (no standalone dual-supplement RCT PMID cited here)."
+          },
+          "citationTitle": ""
+        },
+        {
+          "partnerIngredientId": "vitamin-b1",
+          "mechanismSummary": "Thiamine pyrophosphokinase requires Mg2+ to convert thiamine to active thiamine pyrophosphate (TPP), and pyruvate dehydrogenase requires both Mg2+ and TPP.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Established enzymatic cofactor biochemistry without dedicated human dual-supplement RCT."
+          },
+          "citationTitle": ""
+        }
+      ],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "melatonin",
+      "displayName": "Melatonin",
+      "category": "LongevityCompound",
+      "standardUnit": "mg",
+      "nihRda": null,
+      "nihUl": null,
+      "ulAge51Plus": null,
+      "ulBasis": null,
+      "ulSourceUrl": null,
+      "referenceCeiling": {
+        "value": 10,
+        "unit": "mg",
+        "basis": "High-Dose RCT Meta-Analysis Benchmark (Not an NIH UL): No NIH UL exists. Systematic meta-analysis of trials using >=10 mg/day found no rise in serious adverse events in low-bias subsets, though non-serious drowsiness, headache, and dizziness increased (`RR 1.40`)."
+      },
+      "ulWarningNote": "No NIH UL exists. Meta-analysis of high-dose (>=10 mg/day) adult RCTs shows increased drowsiness, headache, and dizziness; physiological circadian dosing is 0.3–1 mg.",
+      "ulPubmedId": "34923676",
+      "ulCitationTitle": "Safety of higher doses of melatonin in adults: A systematic review and meta-analysis.",
+      "solubility": "water",
+      "preferredSlot": "pre_bed",
+      "dsldOnMarketLabelCount": 1630,
+      "dsldMedianDose": 3,
+      "commonForms": [
+        {
+          "name": "Micro-Dose Dual-Release Melatonin (0.3–1 mg)",
+          "quality": "preferred",
+          "note": "Mimics endogenous nocturnal physiological plasma curve without next-day hangover."
+        },
+        {
+          "name": "High-Dose Immediate Tablet (10+ mg)",
+          "quality": "inferior",
+          "note": "Creates 30-to-100x supraphysiological plasma spikes and frequently causes vivid dreams or early-morning awakening."
+        }
+      ],
+      "antagonists": [],
+      "synergies": [],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "molybdenum",
+      "displayName": "Molybdenum",
+      "category": "Mineral",
+      "standardUnit": "mcg",
+      "nihRda": 45,
+      "nihUl": 2000,
+      "ulAge51Plus": null,
+      "ulBasis": "total_food_and_supplement",
+      "ulSourceUrl": "https://ods.od.nih.gov/factsheets/Molybdenum-HealthProfessional/",
+      "referenceCeiling": null,
+      "ulWarningNote": "Adult US IOM UL is 2,000 mcg/day (2 mg/day), derived from animal reproductive toxicity data; EFSA sets a more conservative 600 mcg/day adult UL and clinical human toxicity data remain sparse.",
+      "ulPubmedId": "38187804",
+      "ulCitationTitle": "Molybdenum - a scoping review for Nordic Nutrition Recommendations 2023.",
+      "solubility": "chelated",
+      "preferredSlot": "evening_meal",
+      "dsldOnMarketLabelCount": 4602,
+      "dsldMedianDose": 50,
+      "commonForms": [
+        {
+          "name": "Molybdenum Glycinate Chelate",
+          "quality": "preferred",
+          "note": "High bioavailability cofactor for sulfite oxidase and aldehyde oxidase."
+        }
+      ],
+      "antagonists": [
+        {
+          "targetIngredientId": "copper",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "No concern at standard 45–150 mcg daily multivitamin amounts.",
+          "severity": "moderate_competition",
+          "title": "Theoretical Thiomolybdate Copper Chelation (Ruminant/High-Dose Only)",
+          "mechanismSummary": "Thiomolybdate copper antagonism is well-characterized in ruminant nutrition and pharmacologic tetrathiomolybdate therapy, not at physiological human supplement microgram doses.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Ruminant / pharmacologic chelation extrapolation."
+          },
+          "separationHours": 2,
+          "citationTitle": ""
+        }
+      ],
+      "synergies": [],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "nac",
+      "displayName": "NAC (N-Acetyl Cysteine)",
+      "category": "AminoAcid",
+      "standardUnit": "mg",
+      "nihRda": null,
+      "nihUl": null,
+      "ulAge51Plus": null,
+      "ulBasis": null,
+      "ulSourceUrl": null,
+      "referenceCeiling": {
+        "value": 2400,
+        "unit": "mg",
+        "basis": "Clinical Trial Ceiling (Not an NIH UL): No NIH UL exists. Chronic oral supplement trials typically range from 600 to 2,400 mg/day; gastrointestinal discomfort rises at higher multi-gram regimens."
+      },
+      "ulWarningNote": "No NIH UL exists; oral N-acetylcysteine is generally studied up to 2,400 mg/day in adult supplement trials, with dose-dependent GI irritation as the main tolerability limit.",
+      "ulPubmedId": "34208683",
+      "ulCitationTitle": "N -Acetylcysteine (NAC): Impacts on Human Health.",
+      "solubility": "water",
+      "preferredSlot": "morning_fasted",
+      "dsldOnMarketLabelCount": 1651,
+      "dsldMedianDose": 200,
+      "commonForms": [
+        {
+          "name": "Free-Form N-Acetyl-L-Cysteine Capsule",
+          "quality": "preferred",
+          "note": "Stable acetylated cysteine prodrug resistant to spontaneous oxidation."
+        },
+        {
+          "name": "Effervescent NAC Tablet",
+          "quality": "ok",
+          "note": "Rapid dissolution and buffered pH; check sodium content per tablet."
+        }
+      ],
+      "antagonists": [
+        {
+          "targetIngredientId": "copper",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Optional: space standalone copper therapy from multi-gram NAC doses.",
+          "severity": "moderate_competition",
+          "title": "Theoretical Sulfhydryl Metal Binding in Gut Lumen",
+          "mechanismSummary": "The -SH thiol group of NAC can bind free copper ions in vitro, though human copper deficiency from standard oral NAC supplementation is unproven.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "In-vitro thiol binding hypothesis."
+          },
+          "separationHours": 2,
+          "citationTitle": ""
+        }
+      ],
+      "synergies": [
+        {
+          "partnerIngredientId": "glycine",
+          "mechanismSummary": "16-week placebo-controlled GlyNAC RCT (`35975308`) in older adults found combined glycine + N-acetylcysteine restored erythrocyte glutathione deficiency, lowered oxidative stress, and improved mitochondrial function and gait markers.",
+          "pubmedId": "35975308",
+          "evidence": {
+            "pmid": "35975308",
+            "level": "human_rct",
+            "supports": "direct",
+            "note": "16-week GlyNAC randomized clinical trial (NCT01870193)."
+          },
+          "citationTitle": "Supplementing Glycine and N-Acetylcysteine (GlyNAC) in Older Adults Improves Glutathione Deficiency, Oxidative Stress, Mitochondrial Dysfunction, Inflammation, Physical Function, and Aging Hallmarks: A Randomized Clinical Trial."
+        },
+        {
+          "partnerIngredientId": "selenium",
+          "mechanismSummary": "NAC replenishes intracellular cysteine/glutathione substrate utilized by selenium-dependent glutathione peroxidases.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Established glutathione-peroxidase substrate biochemistry."
+          },
+          "citationTitle": ""
+        }
+      ],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "omega-3",
+      "displayName": "Omega-3 (EPA + DHA)",
+      "category": "Lipid",
+      "standardUnit": "mg",
+      "nihRda": null,
+      "nihUl": null,
+      "ulAge51Plus": null,
+      "ulBasis": null,
+      "ulSourceUrl": null,
+      "referenceCeiling": {
+        "value": 5000,
+        "unit": "mg",
+        "basis": "EFSA / FDA Advisory (Not an NIH UL): US IOM/NIH did not set a statutory UL for EPA+DHA. EFSA concluded up to 5,000 mg/day supplemental EPA+DHA does not raise bleeding safety concerns for adults; US FDA historically used 3,000 mg/day dietary+supplemental guidance (max 2,000 mg/day supplemental) on health-claim rules.",
+        "sourceUrl": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/"
+      },
+      "ulWarningNote": "No statutory US NIH UL exists. EFSA sets 5,000 mg/day combined EPA+DHA as a safe adult supplemental ceiling, while doses >=3,000 mg/day warrant atrial fibrillation and antiplatelet caution in higher-risk cardiology patients.",
+      "ulPubmedId": "32114706",
+      "ulCitationTitle": "Omega-3 fatty acids for the primary and secondary prevention of cardiovascular disease.",
+      "solubility": "fat",
+      "preferredSlot": "midday_fat_meal",
+      "dsldOnMarketLabelCount": 4839,
+      "dsldMedianDose": 772.5,
+      "commonForms": [
+        {
+          "name": "Re-Esterified Triglyceride (rTG)",
+          "quality": "preferred",
+          "note": "70%+ higher bioavailability than ethyl esters even when taken with a low-fat meal."
+        },
+        {
+          "name": "Phospholipid Krill / Algal Triglyceride",
+          "quality": "preferred",
+          "note": "Amphiphilic phospholipids disperse readily in gastric fluid without fishy reflux."
+        },
+        {
+          "name": "Ethyl Ester (EE) Concentrates",
+          "quality": "inferior",
+          "note": "Requires pancreatic carboxyl ester lipase stimulated by a high-fat meal; up to 3x lower absorption fasted."
+        }
+      ],
+      "antagonists": [
+        {
+          "targetIngredientId": "vitamin-e",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Notify physicians prior to surgery or anticoagulant therapy when taking >3 g/day EPA+DHA alongside >=400 IU vitamin E.",
+          "severity": "moderate_competition",
+          "title": "Theoretical Additive Antiplatelet Caution (Limited Controlled Evidence)",
+          "mechanismSummary": "High-dose EPA/DHA and high-dose alpha-tocopherol both exhibit antiplatelet activity; hemostasis reviews note anecdotal bleeding concerns in polypharmacy/surgery contexts while controlled standalone trials remain limited.",
+          "pubmedId": "22300597",
+          "evidence": {
+            "pmid": "22300597",
+            "level": "review",
+            "supports": "partial",
+            "note": "Review examining fish oil and vitamin E hemostasis literature and limited controlled trial data."
+          },
+          "separationHours": 0,
+          "citationTitle": "Anticoagulant activity of select dietary supplements."
+        }
+      ],
+      "synergies": [],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "potassium",
+      "displayName": "Potassium",
+      "category": "Mineral",
+      "standardUnit": "mg",
+      "nihRda": 3400,
+      "nihUl": null,
+      "ulAge51Plus": null,
+      "ulBasis": null,
+      "ulSourceUrl": null,
+      "referenceCeiling": {
+        "value": 1500,
+        "unit": "mg",
+        "basis": "StackBiomed Reference Flag (Not an NIH UL): US IOM found no UL for potassium from foods in healthy adults with normal kidney function. US FDA limits single OTC potassium chloride tablets to 99 mg due to local GI mucosal lesions, and supplemental potassium requires caution in CKD or ACEi/ARB therapy due to hyperkalemia.",
+        "sourceUrl": "https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/"
+      },
+      "ulWarningNote": "No statutory NIH UL applies to healthy adults with normal renal clearance. However, CKD patients and ACEi/ARB users face clinically significant hyperkalemia risk from supplemental potassium.",
+      "ulPubmedId": "35609996",
+      "ulCitationTitle": "Effects of Short-Term Potassium Chloride Supplementation in Patients with CKD.",
+      "solubility": "water",
+      "preferredSlot": "midday_fat_meal",
+      "dsldOnMarketLabelCount": 12356,
+      "dsldMedianDose": 99,
+      "commonForms": [
+        {
+          "name": "Potassium Citrate",
+          "quality": "preferred",
+          "note": "Alkalinizing organic salt that reduces urinary calcium excretion and buffers dietary acid load."
+        },
+        {
+          "name": "Potassium Gluconate",
+          "quality": "ok",
+          "note": "Gentle on gastric mucosa but low elemental potassium density (~16% by weight)."
+        },
+        {
+          "name": "Potassium Chloride (Wax-Matrix Tablet)",
+          "quality": "inferior",
+          "note": "Concentrated solid KCl tablets carry a higher risk of localized gastrointestinal mucosal irritation."
+        }
+      ],
+      "antagonists": [],
+      "synergies": [
+        {
+          "partnerIngredientId": "magnesium",
+          "mechanismSummary": "Cellular magnesium depletion impairs Na+/K+-ATPase and promotes renal potassium wasting; hypokalemia frequently resists correction until magnesium is repleted.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Established renal/cellular electrolyte physiology mechanism."
+          },
+          "citationTitle": ""
+        }
+      ],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "quercetin",
+      "displayName": "Quercetin",
+      "category": "Botanical",
+      "standardUnit": "mg",
+      "nihRda": null,
+      "nihUl": null,
+      "ulAge51Plus": null,
+      "ulBasis": null,
+      "ulSourceUrl": null,
+      "referenceCeiling": {
+        "value": 1000,
+        "unit": "mg",
+        "basis": "Clinical Trial Ceiling (Not an NIH UL): No NIH UL exists. Short-term trials typically stop at 500–1,000 mg/day; safety data for continuous >=1,000 mg/day supplementation beyond 12 weeks are lacking."
+      },
+      "ulWarningNote": "No NIH UL exists. Published human data for continuous high-dose (>=1,000 mg/day) supplementation beyond 12 weeks remain lacking, and drug transporter interactions occur.",
+      "ulPubmedId": "29127724",
+      "ulCitationTitle": "Safety Aspects of the Use of Quercetin as a Dietary Supplement.",
+      "solubility": "fat",
+      "preferredSlot": "midday_fat_meal",
+      "dsldOnMarketLabelCount": 2290,
+      "dsldMedianDose": 100,
+      "commonForms": [
+        {
+          "name": "Quercetin Phytosome / EMIQ",
+          "quality": "preferred",
+          "note": "Sunflower phospholipid complex achieves up to 20x higher plasma exposure than unformulated quercetin dihydrate."
+        },
+        {
+          "name": "Unformulated Quercetin Dihydrate",
+          "quality": "inferior",
+          "note": "Crystalline flavonoid with poor aqueous and lipid solubility (<2% oral absorption)."
+        }
+      ],
+      "antagonists": [
+        {
+          "targetIngredientId": "iron",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Take therapeutic iron separately from polyphenol/quercetin meals.",
+          "severity": "moderate_competition",
+          "title": "Proposed Flavonoid Catechol Iron Chelation",
+          "mechanismSummary": "Polyphenol catechol rings like quercetin bind non-heme iron in experimental lumen models; exact impact of isolated capsules on ferrous bisglycinate absorption in humans needs further study.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "In-vitro polyphenol chelation hypothesis."
+          },
+          "separationHours": 3,
+          "citationTitle": ""
+        }
+      ],
+      "synergies": [
+        {
+          "partnerIngredientId": "vitamin-c",
+          "mechanismSummary": "Ascorbate is hypothesized in vitro to regenerate oxidized quercetin quinones, though dual human efficacy trials remain inconclusive.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "In-vitro antioxidant recycling hypothesis."
+          },
+          "citationTitle": ""
+        }
+      ],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "resveratrol",
+      "displayName": "Resveratrol",
+      "category": "LongevityCompound",
+      "standardUnit": "mg",
+      "nihRda": null,
+      "nihUl": null,
+      "ulAge51Plus": null,
+      "ulBasis": null,
+      "ulSourceUrl": null,
+      "referenceCeiling": {
+        "value": 1500,
+        "unit": "mg",
+        "basis": "Clinical GI Tolerability Ceiling (Not an NIH UL): No NIH UL exists. Trans-resveratrol doses above 1,000–1,500 mg/day increase GI side effects (diarrhea, nausea) and inhibit CYP2C9/3A4 drug metabolism."
+      },
+      "ulWarningNote": "No NIH UL exists. Multi-gram trans-resveratrol increases gastrointestinal adverse reactions and potential CYP-enzyme drug interactions; safety trials remain heterogeneous.",
+      "ulPubmedId": "40502812",
+      "ulCitationTitle": "Resveratrol: Molecular Mechanisms, Health Benefits, and Potential Adverse Effects.",
+      "solubility": "fat",
+      "preferredSlot": "midday_fat_meal",
+      "dsldOnMarketLabelCount": 1516,
+      "dsldMedianDose": 50,
+      "commonForms": [
+        {
+          "name": "Micronized 98% Trans-Resveratrol",
+          "quality": "preferred",
+          "note": "Biologically active trans-isomer; particle micronization + lipid meal increases Cmax 3-fold."
+        },
+        {
+          "name": "Low-Purity Polygonum Cuspidatum Extract",
+          "quality": "inferior",
+          "note": "Contains anthraquinone emodin, a stimulant laxative causing abdominal cramping."
+        }
+      ],
+      "antagonists": [],
+      "synergies": [],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "selenium",
+      "displayName": "Selenium",
+      "category": "Mineral",
+      "standardUnit": "mcg",
+      "nihRda": 55,
+      "nihUl": 400,
+      "ulAge51Plus": null,
+      "ulBasis": "total_food_and_supplement",
+      "ulSourceUrl": "https://ods.od.nih.gov/factsheets/Selenium-HealthProfessional/",
+      "referenceCeiling": null,
+      "ulWarningNote": "Selenium has a narrow safety window; chronic intake above the 400 mcg/day adult NIH UL risks selenosis (brittle nails, alopecia, garlic breath, neurological adverse effects).",
+      "ulPubmedId": "36768955",
+      "ulCitationTitle": "Biological Activity of Selenium and Its Impact on Human Health.",
+      "solubility": "chelated",
+      "preferredSlot": "midday_fat_meal",
+      "dsldOnMarketLabelCount": 7828,
+      "dsldMedianDose": 60,
+      "commonForms": [
+        {
+          "name": "L-Selenomethionine",
+          "quality": "preferred",
+          "note": ">90% gastrointestinal absorption via methionine amino acid transporters."
+        },
+        {
+          "name": "Methylselenocysteine",
+          "quality": "preferred",
+          "note": "Direct precursor to methylselenol without non-specific protein incorporation."
+        },
+        {
+          "name": "Sodium Selenite",
+          "quality": "inferior",
+          "note": "Inorganic salt (~50% absorption) that can be reduced to elemental unabsorbable selenium by high-dose Vitamin C."
+        }
+      ],
+      "antagonists": [
+        {
+          "targetIngredientId": "vitamin-c",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Use L-selenomethionine or separate inorganic sodium selenite from gram-scale vitamin C.",
+          "severity": "moderate_competition",
+          "title": "Proposed Ascorbate Reduction of Inorganic Sodium Selenite Only",
+          "mechanismSummary": "Chemical reduction by >500 mg ascorbic acid applies specifically to inorganic selenite salts rather than organic L-selenomethionine.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Form-specific inorganic selenite redox chemistry hypothesis."
+          },
+          "separationHours": 2,
+          "citationTitle": ""
+        }
+      ],
+      "synergies": [
+        {
+          "partnerIngredientId": "iodine",
+          "mechanismSummary": "Iodine provides substrate for thyroid hormone biosynthesis while selenoproteins (GPx and DIO1/DIO2 deiodinases) protect thyrocytes against H2O2 oxidative stress and activate T4 to T3 (`36834802`).",
+          "pubmedId": "36834802",
+          "evidence": {
+            "pmid": "36834802",
+            "level": "review",
+            "supports": "partial",
+            "note": "Review detailing interdependent thyroidal actions of iodine and selenium."
+          },
+          "citationTitle": "Selenium, Iodine and Iron-Essential Trace Elements for Thyroid Hormone Synthesis and Metabolism."
+        },
+        {
+          "partnerIngredientId": "vitamin-e",
+          "mechanismSummary": "Selenium-dependent glutathione peroxidases and membrane alpha-tocopherol operate sequentially to quench and neutralize lipid hydroperoxides (`37236134`).",
+          "pubmedId": "37236134",
+          "evidence": {
+            "pmid": "37236134",
+            "level": "review",
+            "supports": "partial",
+            "note": "Review of selenium, vitamin E, and vitamin C enzymatic antioxidant network."
+          },
+          "citationTitle": "Selenium vitaminology: The connection between selenium, vitamin C, vitamin E, and ergothioneine."
+        },
+        {
+          "partnerIngredientId": "vitamin-c",
+          "mechanismSummary": "Selenocysteine-containing thioredoxin reductase reduces ascorbyl radicals back into active ascorbate (`37236134`).",
+          "pubmedId": "37236134",
+          "evidence": {
+            "pmid": "37236134",
+            "level": "review",
+            "supports": "partial",
+            "note": "Review explaining thioredoxin reductase regeneration of ascorbic acid."
+          },
+          "citationTitle": "Selenium vitaminology: The connection between selenium, vitamin C, vitamin E, and ergothioneine."
+        },
+        {
+          "partnerIngredientId": "nac",
+          "mechanismSummary": "NAC provides cysteine for cellular glutathione synthesis, which serves as the reducing cosubstrate required by selenium-dependent glutathione peroxidase.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Established biochemical cosubstrate link without single co-administration human RCT cited here."
+          },
+          "citationTitle": ""
+        }
+      ],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "taurine",
+      "displayName": "Taurine",
+      "category": "AminoAcid",
+      "standardUnit": "mg",
+      "nihRda": null,
+      "nihUl": null,
+      "ulAge51Plus": null,
+      "ulBasis": null,
+      "ulSourceUrl": null,
+      "referenceCeiling": {
+        "value": 3000,
+        "unit": "mg",
+        "basis": "Observed Safe Level — Shao & Hathcock (Not an NIH UL): No NIH UL exists. Quantitative risk assessment (Shao & Hathcock 2008) identified 3,000 mg/day as the Observed Safe Level (OSL) due to limited long-term safety trial data at higher chronic intakes."
+      },
+      "ulWarningNote": "No NIH UL exists. Shao & Hathcock quantitative risk assessment established 3,000 mg/day as the human Observed Safe Level (OSL) given limited long-term chronic safety data at higher doses.",
+      "ulPubmedId": "18325648",
+      "ulCitationTitle": "Risk assessment for the amino acids taurine, L-glutamine and L-arginine.",
+      "solubility": "water",
+      "preferredSlot": "morning_fasted",
+      "dsldOnMarketLabelCount": 3596,
+      "dsldMedianDose": 500,
+      "commonForms": [
+        {
+          "name": "Free-Form Pharmaceutical Grade Taurine",
+          "quality": "preferred",
+          "note": "Rapidly absorbed via the TauT (SLC6A6) transporter with peak plasma concentration at 90 minutes."
+        }
+      ],
+      "antagonists": [],
+      "synergies": [],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "vitamin-a",
+      "displayName": "Vitamin A (Retinol)",
+      "category": "Vitamin",
+      "standardUnit": "mcg",
+      "nihRda": 900,
+      "nihUl": 3000,
+      "ulAge51Plus": null,
+      "ulBasis": "total_food_and_supplement",
+      "ulSourceUrl": "https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/",
+      "referenceCeiling": null,
+      "ulWarningNote": "The 3,000 mcg RAE/day adult NIH UL applies ONLY to preformed vitamin A (retinol/retinyl esters) due to hepatotoxicity and teratogenicity; provitamin A carotenoids (beta-carotene) are exempt from this UL, though high-dose supplemental beta-carotene is discouraged in smokers.",
+      "ulPubmedId": "34069881",
+      "ulCitationTitle": "Vitamin A Update: Forms, Sources, Kinetics, Detection, Function, Deficiency, Therapeutic Use and Toxicity.",
+      "solubility": "fat",
+      "preferredSlot": "midday_fat_meal",
+      "dsldOnMarketLabelCount": 11423,
+      "dsldMedianDose": 1050,
+      "commonForms": [
+        {
+          "name": "Retinyl Palmitate + Mixed Carotenoids",
+          "quality": "preferred",
+          "note": "Provides direct retinoid activity alongside regulated beta-carotene conversion."
+        },
+        {
+          "name": "Synthetic All-Rac Beta-Carotene (High Dose)",
+          "quality": "inferior",
+          "note": "High-dose isolated synthetic beta-carotene (>20 mg/day) increased lung cancer risk in smokers in the ATBC/CARET trials."
+        }
+      ],
+      "antagonists": [
+        {
+          "targetIngredientId": "vitamin-d3",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Keep preformed retinol well below 3,000 mcg RAE/day or prefer mixed carotenoids while maintaining replete serum 25(OH)D.",
+          "severity": "moderate_competition",
+          "title": "Theoretical VDR / RXR Nuclear Receptor Competition With Vitamin D3",
+          "mechanismSummary": "Preformed retinol metabolism via RAR shares nuclear RXR co-regulators with VDR; high preformed retinol may blunt calcitriol signaling when vitamin D is deficient, though human RCT proof of antagonism in healthy adults is lacking.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Receptor heterodimer competition hypothesis."
+          },
+          "separationHours": 0,
+          "citationTitle": ""
+        }
+      ],
+      "synergies": [
+        {
+          "partnerIngredientId": "zinc",
+          "mechanismSummary": "Randomized placebo-controlled trial (`33409923`, n=86) found combined zinc, vitamin A, and magnesium supplementation raised FT4 and decreased hs-CRP over 10 weeks in hypothyroid patients.",
+          "pubmedId": "33409923",
+          "evidence": {
+            "pmid": "33409923",
+            "level": "human_rct",
+            "supports": "direct",
+            "note": "10-week double-blind RCT evaluating combined zinc, vitamin A, and magnesium."
+          },
+          "citationTitle": "Randomized Study of the Effects of Zinc, Vitamin A, and Magnesium Co-supplementation on Thyroid Function, Oxidative Stress, and hs-CRP in Patients with Hypothyroidism."
+        }
+      ],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "vitamin-b1",
+      "displayName": "Vitamin B1 (Thiamine)",
+      "category": "Vitamin",
+      "standardUnit": "mg",
+      "nihRda": 1.2,
+      "nihUl": null,
+      "ulAge51Plus": null,
+      "ulBasis": null,
+      "ulSourceUrl": null,
+      "referenceCeiling": null,
+      "ulWarningNote": "No NIH UL exists for oral thiamine due to saturable active jejunal transport and rapid renal excretion of excess free thiamine.",
+      "ulPubmedId": "32148929",
+      "ulCitationTitle": "Thiamine (vitamin B1) in septic shock: a targeted therapy.",
+      "solubility": "water",
+      "preferredSlot": "morning_fasted",
+      "dsldOnMarketLabelCount": 10005,
+      "dsldMedianDose": 5,
+      "commonForms": [
+        {
+          "name": "Benfotiamine (S-Benzoylthiamine O-Monophosphate)",
+          "quality": "preferred",
+          "note": "Lipid-soluble S-acyl derivative achieving 5x higher plasma and intracellular thiamine pyrophosphate (TPP) levels."
+        },
+        {
+          "name": "Thiamine Hydrochloride (HCl)",
+          "quality": "ok",
+          "note": "Standard water-soluble salt; active transport saturates above ~5-10 mg single doses."
+        }
+      ],
+      "antagonists": [],
+      "synergies": [
+        {
+          "partnerIngredientId": "magnesium",
+          "mechanismSummary": "Magnesium is required as Mg-ATP to activate thiamine pyrophosphokinase into biologically active TPP.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Established enzymatic phosphorylation cofactor link."
+          },
+          "citationTitle": ""
+        }
+      ],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "vitamin-b12",
+      "displayName": "Vitamin B12",
+      "category": "Vitamin",
+      "standardUnit": "mcg",
+      "nihRda": 2.4,
+      "nihUl": null,
+      "ulAge51Plus": null,
+      "ulBasis": null,
+      "ulSourceUrl": null,
+      "referenceCeiling": null,
+      "ulWarningNote": "No NIH UL exists because oral intrinsic-factor and passive absorption show low toxicity potential even at milligram-range oral cyanocobalamin/methylcobalamin doses.",
+      "ulPubmedId": "22254022",
+      "ulCitationTitle": "Vitamin B12 in health and disease.",
+      "solubility": "water",
+      "preferredSlot": "morning_fasted",
+      "dsldOnMarketLabelCount": 14214,
+      "dsldMedianDose": 35,
+      "commonForms": [
+        {
+          "name": "Methylcobalamin + Adenosylcobalamin",
+          "quality": "preferred",
+          "note": "Bioidentical cytosolic and mitochondrial coenzyme forms with superior tissue retention."
+        },
+        {
+          "name": "Hydroxocobalamin",
+          "quality": "preferred",
+          "note": "Natural depot precursor form with long plasma half-life and nitric oxide scavenging capacity."
+        },
+        {
+          "name": "Cyanocobalamin",
+          "quality": "inferior",
+          "note": "Synthetic cyanide-bound form requiring decyanation and hepatic glutathione reduction before activation."
+        }
+      ],
+      "antagonists": [
+        {
+          "targetIngredientId": "vitamin-c",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Low practical impact; prefer methylcobalamin/hydroxocobalamin or space from >1,000 mg vitamin C if B12-deficient.",
+          "severity": "low_bioavailability",
+          "title": "In-Vitro Ascorbate Degradation Hypothesis (Unconfirmed in Humans)",
+          "mechanismSummary": "Concentrated ascorbic acid reduced unprotected cyanocobalamin in historical in-vitro assays, though human B12 status is protected by gastric R-binders and intrinsic factor.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Historical in-vitro chemistry hypothesis."
+          },
+          "separationHours": 1,
+          "citationTitle": ""
+        }
+      ],
+      "synergies": [
+        {
+          "partnerIngredientId": "folate",
+          "mechanismSummary": "Meta-analysis of 12 RCTs (`11339443`, n=1,114) confirmed adding vitamin B12 to folic acid produced an incremental 7% lowering of blood homocysteine beyond the 25% folic-acid effect.",
+          "pubmedId": "11339443",
+          "evidence": {
+            "pmid": "11339443",
+            "level": "human_rct",
+            "supports": "direct",
+            "note": "12-RCT individual-data meta-analysis of homocysteine lowering with folic acid and B12."
+          },
+          "citationTitle": "Lowering blood homocysteine with folic acid-based supplements: meta-analysis of randomised trials."
+        }
+      ],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "vitamin-b2",
+      "displayName": "Vitamin B2 (Riboflavin)",
+      "category": "Vitamin",
+      "standardUnit": "mg",
+      "nihRda": 1.3,
+      "nihUl": null,
+      "ulAge51Plus": null,
+      "ulBasis": null,
+      "ulSourceUrl": null,
+      "referenceCeiling": null,
+      "ulWarningNote": "No NIH UL exists; oral riboflavin absorption saturates near ~27 mg per dose and adverse reactions at 400 mg/day migraine doses are mild (primarily harmless yellow urine).",
+      "ulPubmedId": "28485121",
+      "ulCitationTitle": "Prophylaxis of migraine headaches with riboflavin: A systematic review.",
+      "solubility": "water",
+      "preferredSlot": "morning_fasted",
+      "dsldOnMarketLabelCount": 9913,
+      "dsldMedianDose": 4,
+      "commonForms": [
+        {
+          "name": "Riboflavin-5-Phosphate (FMN)",
+          "quality": "preferred",
+          "note": "Pre-phosphorylated flavin mononucleotide coenzyme form."
+        },
+        {
+          "name": "Standard Riboflavin",
+          "quality": "ok",
+          "note": "Well absorbed up to ~25-30 mg with food; used at 400 mg/day in migraine prophylaxis trials."
+        }
+      ],
+      "antagonists": [],
+      "synergies": [
+        {
+          "partnerIngredientId": "folate",
+          "mechanismSummary": "FAD from riboflavin acts as the essential enzymatic cofactor for MTHFR, linking riboflavin status to folate one-carbon cycling and homocysteine metabolism (`25815319`).",
+          "pubmedId": "25815319",
+          "evidence": {
+            "pmid": "25815319",
+            "level": "review",
+            "supports": "partial",
+            "note": "Review addressing riboflavin-dependent MTHFR and folate metabolism."
+          },
+          "citationTitle": "Vitamin supplementation as possible prophylactic treatment against migraine with aura and menstrual migraine."
+        }
+      ],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "vitamin-b6",
+      "displayName": "Vitamin B6",
+      "category": "Vitamin",
+      "standardUnit": "mg",
+      "nihRda": 1.7,
+      "nihUl": 100,
+      "ulAge51Plus": null,
+      "ulBasis": "total_food_and_supplement",
+      "ulSourceUrl": "https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/",
+      "referenceCeiling": null,
+      "ulWarningNote": "The US IOM/NIH adult UL is 100 mg/day, whereas EFSA lowered its adult UL in 2023 to 12 mg/day; chronic supraphysiologic pyridoxine can trigger dorsal root ganglion sensory neuropathy, and rare lower-dose cases have been reported.",
+      "ulPubmedId": "38098895",
+      "ulCitationTitle": "Vitamin B6 Toxicity Secondary to Daily Multivitamin Use: A Case Report.",
+      "solubility": "water",
+      "preferredSlot": "morning_fasted",
+      "dsldOnMarketLabelCount": 14906,
+      "dsldMedianDose": 6,
+      "commonForms": [
+        {
+          "name": "Pyridoxal-5-Phosphate (P-5-P)",
+          "quality": "preferred",
+          "note": "Coenzyme active form; bypasses hepatic pyridoxine kinase saturation and carries lower risk of paradox pyridoxine neuropathy."
+        },
+        {
+          "name": "Pyridoxine Hydrochloride (HCl)",
+          "quality": "inferior",
+          "note": "Inactive vitamer that can saturate hepatic conversion at high doses (>25-50 mg/day) and competitively inhibit P-5-P dependent enzymes."
+        }
+      ],
+      "antagonists": [],
+      "synergies": [
+        {
+          "partnerIngredientId": "magnesium",
+          "mechanismSummary": "Phase IV RCT (`30562392`, n=264) showed non-inferiority across the whole low-magnesium cohort and 24% greater DASS-42 stress reduction for Mg+B6 in the severe-stress subgroup (n=162, P=0.0203).",
+          "pubmedId": "30562392",
+          "evidence": {
+            "pmid": "30562392",
+            "level": "human_rct",
+            "supports": "direct",
+            "note": "Phase IV randomized trial evaluating Mg + vitamin B6 vs Mg alone on stress."
+          },
+          "citationTitle": "Superiority of magnesium and vitamin B6 over magnesium alone on severe stress in healthy adults with low magnesemia: A randomized, single-blind clinical trial."
+        }
+      ],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "vitamin-c",
+      "displayName": "Vitamin C",
+      "category": "Vitamin",
+      "standardUnit": "mg",
+      "nihRda": 90,
+      "nihUl": 2000,
+      "ulAge51Plus": null,
+      "ulBasis": "total_food_and_supplement",
+      "ulSourceUrl": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/",
+      "referenceCeiling": null,
+      "ulWarningNote": "Intakes exceeding the 2,000 mg/day adult NIH UL saturate SVCT1 intestinal absorption, causing osmotic diarrhea and increasing urinary oxalate crystallization risk in stone formers.",
+      "ulPubmedId": "33668681",
+      "ulCitationTitle": "Vitamin C-Sources, Physiological Role, Kinetics, Deficiency, Use, Toxicity, and Determination.",
+      "solubility": "water",
+      "preferredSlot": "morning_fasted",
+      "dsldOnMarketLabelCount": 19739,
+      "dsldMedianDose": 120,
+      "commonForms": [
+        {
+          "name": "Liposomal Sodium Ascorbate",
+          "quality": "preferred",
+          "note": "Phospholipid encapsulation bypasses SVCT1 saturation at doses >500 mg."
+        },
+        {
+          "name": "L-Ascorbic Acid",
+          "quality": "preferred",
+          "note": "Nearly 100% bioavailable at single doses of 100-250 mg; acidic in sensitive stomachs."
+        },
+        {
+          "name": "Calcium Ascorbate (Buffered)",
+          "quality": "ok",
+          "note": "Neutral pH for gastric comfort, though adds ~100 mg elemental calcium per 1,000 mg ascorbate."
+        }
+      ],
+      "antagonists": [
+        {
+          "targetIngredientId": "copper",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Separate gram-scale vitamin C (>1,000 mg) from therapeutic copper if treating hypocupremia.",
+          "severity": "moderate_competition",
+          "title": "Proposed Ascorbate Cupric Reduction (Unverified Clinically)",
+          "mechanismSummary": "Very high intraluminal vitamin C can reduce Cu2+ to Cu1+ in vitro, though healthy human diets and moderate supplementation have not shown consistent copper depletion.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "In-vitro redox chemistry hypothesis."
+          },
+          "separationHours": 2,
+          "citationTitle": ""
+        },
+        {
+          "targetIngredientId": "vitamin-b12",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Low practical concern; optional 1-hour spacing when taking megadose (>1,000 mg) ascorbic acid.",
+          "severity": "low_bioavailability",
+          "title": "In-Vitro Acidic Corrinoid Reduction Hypothesis",
+          "mechanismSummary": "Older test-tube studies noted free vitamin B12 degradation with gram-scale ascorbic acid in heated acidic solutions, yet human observational studies with intrinsic-factor protection do not confirm deficiency.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "In-vitro chemistry observation lacking clinical human deficiency proof."
+          },
+          "separationHours": 1,
+          "citationTitle": ""
+        },
+        {
+          "targetIngredientId": "selenium",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Prefer L-selenomethionine over sodium selenite when co-formulated with vitamin C.",
+          "severity": "moderate_competition",
+          "title": "Proposed Selenite Reduction to Elemental Selenium (Inorganic Form Only)",
+          "mechanismSummary": "In vitro, ascorbic acid can reduce inorganic sodium selenite into poorly absorbed elemental selenium (does NOT affect organic L-selenomethionine). Direct clinical trials proving impairment in balanced supplement formulas remain limited.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Form-specific inorganic selenite chemistry hypothesis; organic L-selenomethionine avoids this reaction."
+          },
+          "separationHours": 2,
+          "citationTitle": ""
+        }
+      ],
+      "synergies": [
+        {
+          "partnerIngredientId": "iron",
+          "mechanismSummary": "Ascorbic acid prevents insoluble iron-hydroxide complexes and reduces Fe3+ to Fe2+, significantly increasing duodenal non-heme iron absorption (`2507689`).",
+          "pubmedId": "2507689",
+          "evidence": {
+            "pmid": "2507689",
+            "level": "review",
+            "supports": "partial",
+            "note": "Review detailing dual chemical mechanism of vitamin C on dietary non-heme iron uptake."
+          },
+          "citationTitle": "The role of vitamin C in iron absorption."
+        },
+        {
+          "partnerIngredientId": "vitamin-e",
+          "mechanismSummary": "Water-soluble ascorbate donates reducing equivalents to regenerate active alpha-tocopherol from tocopheroxyl radicals at membrane interfaces (`37236134`).",
+          "pubmedId": "37236134",
+          "evidence": {
+            "pmid": "37236134",
+            "level": "review",
+            "supports": "partial",
+            "note": "Biochemical antioxidant-network review connecting ascorbate, alpha-tocopherol, and selenium."
+          },
+          "citationTitle": "Selenium vitaminology: The connection between selenium, vitamin C, vitamin E, and ergothioneine."
+        },
+        {
+          "partnerIngredientId": "selenium",
+          "mechanismSummary": "Selenoprotein thioredoxin reductase recycles oxidized ascorbyl radicals back into active vitamin C alongside glutathione peroxidase lipid protection (`37236134`).",
+          "pubmedId": "37236134",
+          "evidence": {
+            "pmid": "37236134",
+            "level": "review",
+            "supports": "partial",
+            "note": "Review detailing selenoprotein thioredoxin reductase regeneration of ascorbic acid."
+          },
+          "citationTitle": "Selenium vitaminology: The connection between selenium, vitamin C, vitamin E, and ergothioneine."
+        },
+        {
+          "partnerIngredientId": "quercetin",
+          "mechanismSummary": "Ascorbate is hypothesized in biochemical assays to recycle oxidized quercetin quinones, though human co-supplementation efficacy trials remain limited.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "In-vitro redox recycling hypothesis without dedicated human dual-RCT proof."
+          },
+          "citationTitle": ""
+        }
+      ],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "vitamin-d3",
+      "displayName": "Vitamin D3",
+      "category": "Vitamin",
+      "standardUnit": "IU",
+      "nihRda": 600,
+      "nihUl": 4000,
+      "ulAge51Plus": null,
+      "ulBasis": "total_food_and_supplement",
+      "ulSourceUrl": "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/",
+      "referenceCeiling": null,
+      "ulWarningNote": "Exceeding the 4,000 IU (100 mcg)/day adult NIH UL without serial serum 25(OH)D monitoring elevates risks of hypercalcemia, hypercalciuria, and nephrocalcinosis.",
+      "ulPubmedId": "30294301",
+      "ulCitationTitle": "Vitamin D Toxicity-A Clinical Perspective.",
+      "solubility": "fat",
+      "preferredSlot": "midday_fat_meal",
+      "dsldOnMarketLabelCount": 14919,
+      "dsldMedianDose": 800,
+      "commonForms": [
+        {
+          "name": "Cholecalciferol (D3 in Olive/MCT Oil)",
+          "quality": "preferred",
+          "note": "Pre-solubilized in triglycerides for immediate chylomicron incorporation; 87% more potent than D2 at raising serum 25(OH)D."
+        },
+        {
+          "name": "Cholecalciferol (Dry Tablet)",
+          "quality": "ok",
+          "note": "Requires co-ingestion with 10-15g dietary fat to stimulate bile acid micelles."
+        },
+        {
+          "name": "Ergocalciferol (Vitamin D2)",
+          "quality": "inferior",
+          "note": "Lower binding affinity to vitamin D-binding protein and faster metabolic clearance than D3."
+        }
+      ],
+      "antagonists": [
+        {
+          "targetIngredientId": "vitamin-a",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Avoid excess preformed retinol (>=3,000 mcg RAE UL) and verify adequate serum 25(OH)D rather than spacing dosing hours (dose-ratio issue).",
+          "severity": "moderate_competition",
+          "title": "Theoretical VDR / RXR Nuclear Receptor Heterodimer Competition",
+          "mechanismSummary": "Active calcitriol (VDR) and retinoic acid (RAR) both dimerize with nuclear RXR; observational data raise questions about bone fracture risk at high preformed retinol intakes when vitamin D status is low, though direct supplemental human antagonism trials remain limited.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Nuclear RXR heterodimer hypothesis and observational bone-risk signals; avoid megadose preformed retinol alongside marginal D3."
+          },
+          "separationHours": 0,
+          "citationTitle": ""
+        }
+      ],
+      "synergies": [
+        {
+          "partnerIngredientId": "magnesium",
+          "mechanismSummary": "12-week double-blind RCT (`35576873`) showed co-administering magnesium glycinate with vitamin D3 improved serum 25(OH)D response versus D3 alone (`29480918` notes hydroxylase cofactor role).",
+          "pubmedId": "35576873",
+          "evidence": {
+            "pmid": "35576873",
+            "level": "human_rct",
+            "supports": "direct",
+            "note": "12-week RCT confirming superior serum 25(OH)D response with Mg + D3 co-supplementation."
+          },
+          "citationTitle": "The effect of combined magnesium and vitamin D supplementation on vitamin D status, systemic inflammation, and blood pressure: A randomized double-blinded controlled trial."
+        },
+        {
+          "partnerIngredientId": "vitamin-k2",
+          "mechanismSummary": "Meta-analysis of 8 RCTs (n=971, `32219282`) showed combined vitamin K + vitamin D significantly increased total bone mineral density (BMD) and lowered undercarboxylated osteocalcin, with favorable effects observed for vitamin K2.",
+          "pubmedId": "32219282",
+          "evidence": {
+            "pmid": "32219282",
+            "level": "human_rct",
+            "supports": "direct",
+            "note": "Meta-analysis of 8 human RCTs demonstrating improved BMD and osteocalcin carboxylation with vitamin D + K co-supplementation."
+          },
+          "citationTitle": "The combination effect of vitamin K and vitamin D on human bone quality: a meta-analysis of randomized controlled trials."
+        },
+        {
+          "partnerIngredientId": "boron",
+          "mechanismSummary": "Boron physiology review (`26770156`) describes boron supporting serum vitamin D utilization and reducing bone mineral loss at 3 mg/day.",
+          "pubmedId": "26770156",
+          "evidence": {
+            "pmid": "26770156",
+            "level": "review",
+            "supports": "partial",
+            "note": "Review summarizing boron effects on vitamin D metabolism and bone turnover."
+          },
+          "citationTitle": "Nothing Boring About Boron."
+        },
+        {
+          "partnerIngredientId": "calcium",
+          "mechanismSummary": "Calcitriol activates intestinal calcium absorption (TRPV6/calbindin-D9k), forming the classical physiological bone-mineral axis when dietary calcium is insufficient.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Canonical endocrine physiology mechanism."
+          },
+          "citationTitle": ""
+        }
+      ],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "vitamin-e",
+      "displayName": "Vitamin E",
+      "category": "Vitamin",
+      "standardUnit": "mg",
+      "nihRda": 15,
+      "nihUl": 1000,
+      "ulAge51Plus": null,
+      "ulBasis": "supplement_only",
+      "ulSourceUrl": "https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/",
+      "referenceCeiling": null,
+      "ulWarningNote": "Supplemental alpha-tocopherol above the 1,000 mg/day adult NIH UL (~1,500 IU natural or ~1,100 IU synthetic) increases hemorrhagic bleeding risk, particularly alongside anticoagulants or antiplatelets.",
+      "ulPubmedId": "40065887",
+      "ulCitationTitle": "Vitamin E (α-Tocopherol): Emerging Clinical Role and Adverse Risks of Supplementation in Adults.",
+      "solubility": "fat",
+      "preferredSlot": "midday_fat_meal",
+      "dsldOnMarketLabelCount": 11894,
+      "dsldMedianDose": 20.1,
+      "commonForms": [
+        {
+          "name": "Mixed Tocopherols (Gamma-Rich) + Tocotrienols",
+          "quality": "preferred",
+          "note": "Preserves physiological gamma- and delta-tocopherol peroxynitrite scavenging."
+        },
+        {
+          "name": "dl-Alpha-Tocopheryl Acetate (Synthetic)",
+          "quality": "inferior",
+          "note": "All-racemic mixture of 8 stereoisomers with only ~50% biological activity of natural d-alpha-tocopherol."
+        }
+      ],
+      "antagonists": [
+        {
+          "targetIngredientId": "vitamin-k2",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Avoid unnecessary megadose alpha-tocopherol (>=400–1,000 mg/day), especially alongside vitamin K2 or anticoagulant medications.",
+          "severity": "moderate_competition",
+          "title": "Hypothesized High-Dose Vitamin E Interference With Vitamin K Metabolism",
+          "mechanismSummary": "Pharmacological alpha-tocopherol doses (>=400–1,000 IU) have been linked clinically and mechanistically to impaired vitamin K-dependent coagulation and hypothesized CYP4F2/xenobiotic vitamin K side-chain catabolism, though exact human pathways remain under study.",
+          "pubmedId": "19019024",
+          "evidence": {
+            "pmid": "19019024",
+            "level": "review",
+            "supports": "partial",
+            "note": "Review evaluating hypothesized enzyme competition and CYP-mediated vitamin K clearance induced by high-dose vitamin E."
+          },
+          "separationHours": 4,
+          "citationTitle": "Vitamin E and K interactions--a 50-year-old problem."
+        },
+        {
+          "targetIngredientId": "omega-3",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Avoid combining multi-gram omega-3 (>3 g/day) with high-dose alpha-tocopherol (>400 IU/day) if taking prescription blood thinners or pre-surgery.",
+          "severity": "moderate_competition",
+          "title": "Potential Additive Antiplatelet & Bleeding Risk Caution",
+          "mechanismSummary": "Reviews summarize case reports and plausible antiplatelet mechanisms when fish oil and high-dose vitamin E are combined (especially alongside warfarin or aspirin), while noting controlled supplement trials remain too limited to prove uniform standalone bleeding risk.",
+          "pubmedId": "22300597",
+          "evidence": {
+            "pmid": "22300597",
+            "level": "review",
+            "supports": "partial",
+            "note": "Review of dietary supplement antiplatelet/hemostasis interactions noting anecdotal hemorrhage risk and limited controlled trials."
+          },
+          "separationHours": 0,
+          "citationTitle": "Anticoagulant activity of select dietary supplements."
+        }
+      ],
+      "synergies": [
+        {
+          "partnerIngredientId": "vitamin-c",
+          "mechanismSummary": "Ascorbate reduces alpha-tocopheroxyl radicals generated during membrane lipid peroxidation scavenging back into active vitamin E (`37236134`).",
+          "pubmedId": "37236134",
+          "evidence": {
+            "pmid": "37236134",
+            "level": "review",
+            "supports": "partial",
+            "note": "Review describing antioxidant recycling between vitamin C and alpha-tocopherol."
+          },
+          "citationTitle": "Selenium vitaminology: The connection between selenium, vitamin C, vitamin E, and ergothioneine."
+        },
+        {
+          "partnerIngredientId": "selenium",
+          "mechanismSummary": "Alpha-tocopherol quenches lipid peroxyl radicals while selenocysteine-dependent glutathione peroxidase converts the resulting lipid hydroperoxides into harmless alcohols (`37236134`).",
+          "pubmedId": "37236134",
+          "evidence": {
+            "pmid": "37236134",
+            "level": "review",
+            "supports": "partial",
+            "note": "Antioxidant network review integrating selenium GPx enzymes and vitamin E."
+          },
+          "citationTitle": "Selenium vitaminology: The connection between selenium, vitamin C, vitamin E, and ergothioneine."
+        }
+      ],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "vitamin-k2",
+      "displayName": "Vitamin K2",
+      "category": "Vitamin",
+      "standardUnit": "mcg",
+      "nihRda": 120,
+      "nihUl": null,
+      "ulAge51Plus": null,
+      "ulBasis": null,
+      "ulSourceUrl": null,
+      "referenceCeiling": null,
+      "ulWarningNote": "No NIH UL is established for vitamin K (low toxicity in healthy adults), but supplemental phylloquinone or menaquinone directly antagonizes vitamin K-antagonist anticoagulants (warfarin).",
+      "ulPubmedId": "38890875",
+      "ulCitationTitle": "Vitamin K2 in Health and Disease: A Clinical Perspective.",
+      "solubility": "fat",
+      "preferredSlot": "midday_fat_meal",
+      "dsldOnMarketLabelCount": 1384,
+      "dsldMedianDose": 80,
+      "commonForms": [
+        {
+          "name": "Menaquinone-7 (All-Trans MK-7)",
+          "quality": "preferred",
+          "note": "Long isoprenoid side chain provides a 72-hour plasma half-life and superior extrahepatic tissue distribution at 90-180 mcg/day."
+        },
+        {
+          "name": "Menaquinone-4 (MK-4)",
+          "quality": "ok",
+          "note": "Short half-life (~1-2 hours); clinical trials typically require 1,500-45,000 mcg divided three times daily."
+        },
+        {
+          "name": "Cis-Isomer MK-7 Blend",
+          "quality": "inferior",
+          "note": "Cis-isomers of MK-7 cannot dock properly into the gamma-glutamyl carboxylase enzyme active site."
+        }
+      ],
+      "antagonists": [
+        {
+          "targetIngredientId": "vitamin-e",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Keep supplemental vitamin E at moderate dietary/antioxidant amounts (<100–200 mg) when relying on MK-7/MK-4.",
+          "severity": "moderate_competition",
+          "title": "High-Dose Vitamin E Potential Interference With Vitamin K Status",
+          "mechanismSummary": "Reviews document potential antagonism of vitamin K clotting and tissue quinone activity by high-dose alpha-tocopherol supplementation via proposed CYP4F2/side-chain competition.",
+          "pubmedId": "19019024",
+          "evidence": {
+            "pmid": "19019024",
+            "level": "review",
+            "supports": "partial",
+            "note": "Review of vitamin E and vitamin K antagonism mechanisms."
+          },
+          "separationHours": 4,
+          "citationTitle": "Vitamin E and K interactions--a 50-year-old problem."
+        }
+      ],
+      "synergies": [
+        {
+          "partnerIngredientId": "vitamin-d3",
+          "mechanismSummary": "Meta-analysis of 8 human RCTs (`32219282`) showed combining vitamin K with vitamin D significantly raised total BMD and cut undercarboxylated osteocalcin, with favorable effects observed for vitamin K2.",
+          "pubmedId": "32219282",
+          "evidence": {
+            "pmid": "32219282",
+            "level": "human_rct",
+            "supports": "direct",
+            "note": "Meta-analysis of 8 human RCTs evaluating combined vitamin K and vitamin D."
+          },
+          "citationTitle": "The combination effect of vitamin K and vitamin D on human bone quality: a meta-analysis of randomized controlled trials."
+        }
+      ],
+      "dataVersion": "2026.11.4"
+    },
+    {
+      "id": "zinc",
+      "displayName": "Zinc",
+      "category": "Mineral",
+      "standardUnit": "mg",
+      "nihRda": 11,
+      "nihUl": 40,
+      "ulAge51Plus": null,
+      "ulBasis": "total_food_and_supplement",
+      "ulSourceUrl": "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/",
+      "referenceCeiling": null,
+      "ulWarningNote": "Total daily zinc intake (food + supplements) above the 40 mg/day adult NIH UL—most commonly reached through chronic supplementation—depresses ceruloplasmin ferroxidase and Cu/Zn-SOD activity, inducing copper deficiency anemia and neuropathy if unbalanced.",
+      "ulPubmedId": "37070154",
+      "ulCitationTitle": "Iatrogenic copper deficiency: Risks and cautions with zinc prescribing.",
+      "solubility": "chelated",
+      "preferredSlot": "evening_meal",
+      "dsldOnMarketLabelCount": 13493,
+      "dsldMedianDose": 11,
+      "commonForms": [
+        {
+          "name": "Zinc Picolinate",
+          "quality": "preferred",
+          "note": "Picolinic acid chelate shows superior erythrocyte zinc incorporation in human crossover trials."
+        },
+        {
+          "name": "Zinc Bisglycinate",
+          "quality": "preferred",
+          "note": "Amino acid chelate that resists dietary phytate binding in the duodenum."
+        },
+        {
+          "name": "Zinc Citrate",
+          "quality": "ok",
+          "note": "Well-absorbed organic salt (~61% bioavailability) with mild metallic aftertaste."
+        },
+        {
+          "name": "Zinc Oxide",
+          "quality": "inferior",
+          "note": "Insoluble inorganic oxide that precipitates in neutral duodenal pH with lowest absorption."
+        }
+      ],
+      "antagonists": [
+        {
+          "targetIngredientId": "copper",
+          "conditionType": "total_daily_ratio",
+          "recommendedRatioText": "Audit total copper intake across whole foods, multivitamins, and other bottles alongside chronic zinc duration (>25–30 mg/day) and relevant labs (serum copper/ceruloplasmin) with a clinician—do not rely on 2h meal spacing or automatically add standalone copper.",
+          "severity": "high_antagonism",
+          "title": "Chronic High-Dose Zinc Depletes Copper via Metallothionein Induction",
+          "mechanismSummary": "Chronic supplemental zinc above 30–40 mg/day induces enterocyte metallothionein, trapping copper in mucosal cells that slough over days and depressing ceruloplasmin ferroxidase and Cu/Zn-SOD activity. Because metallothionein stays induced for days, separating doses by 2 hours does NOT avoid copper depletion; total daily Zn dose and Zn:Cu balance control risk.",
+          "pubmedId": "3365292",
+          "evidence": {
+            "pmid": "3365292",
+            "level": "human_rct",
+            "supports": "direct",
+            "note": "12-week double-blind cross-over trial showing zinc supplementation reduced ceruloplasmin ferroxidase and Cu/Zn E-SOD activity (plus clinical hypocupremia reports PMID 37070154, 37736439)."
+          },
+          "separationHours": 0,
+          "citationTitle": "The effect of zinc supplements on lipoproteins and copper status."
+        },
+        {
+          "targetIngredientId": "iron",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Separate high-dose therapeutic iron (>25–50 mg) from standalone zinc supplements by at least 2 hours.",
+          "severity": "moderate_competition",
+          "title": "High-Dose Oral Iron Inhibits Concomitant Zinc Absorption",
+          "mechanismSummary": "In human ileostomy isotope trials, high bolus oral ferrous iron (100–400 mg) ingested simultaneously with 12 mg zinc significantly cut true fractional zinc absorption from 44% to 23–26% (P < 0.05), though typical low-dose multivitamin ratios show milder effects.",
+          "pubmedId": "14594790",
+          "evidence": {
+            "pmid": "14594790",
+            "level": "human_rct",
+            "supports": "direct",
+            "note": "Stable-isotope ileostomy clinical trial proving concomitant oral iron inhibits intestinal zinc absorption in humans."
+          },
+          "separationHours": 2,
+          "citationTitle": "Iron supplements inhibit zinc but not copper absorption in vivo in ileostomy subjects."
+        },
+        {
+          "targetIngredientId": "calcium",
+          "conditionType": "co_ingested_threshold",
+          "recommendedRatioText": "Consider separating large (>500 mg) calcium boluses from standalone zinc if maximizing zinc repletion during high-phytate meals.",
+          "severity": "moderate_competition",
+          "title": "Theoretical Bolus Calcium-Phytate-Zinc Co-Precipitation (Unverified Standalone)",
+          "mechanismSummary": "Experimental meal studies suggest very high calcium alongside dietary phytate may co-precipitate zinc in the gut lumen, though human clinical depletion from standard Ca+Zn supplements alone remains inconsistent.",
+          "pubmedId": null,
+          "evidence": {
+            "pmid": null,
+            "level": "mechanistic_hypothesis",
+            "supports": "partial",
+            "note": "Mechanistic luminal co-precipitation hypothesis; direct standalone supplement antagonism RCT not linked here."
+          },
+          "separationHours": 2,
+          "citationTitle": ""
+        }
+      ],
+      "synergies": [
+        {
+          "partnerIngredientId": "vitamin-a",
+          "mechanismSummary": "Double-blind RCT (`33409923`, n=86 hypothyroid adults) showed co-supplementation with zinc gluconate, magnesium oxide, and vitamin A significantly increased serum FT4 and reduced hs-CRP compared with placebo (P < 0.05).",
+          "pubmedId": "33409923",
+          "evidence": {
+            "pmid": "33409923",
+            "level": "human_rct",
+            "supports": "direct",
+            "note": "10-week randomized controlled trial of zinc + vitamin A + magnesium co-supplementation in hypothyroid adults."
+          },
+          "citationTitle": "Randomized Study of the Effects of Zinc, Vitamin A, and Magnesium Co-supplementation on Thyroid Function, Oxidative Stress, and hs-CRP in Patients with Hypothyroidism."
+        }
+      ],
+      "dataVersion": "2026.11.4"
+    }
+  ]
+}

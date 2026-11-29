@@ -1,0 +1,30 @@
+{
+  "name": "@stackbiomed/mcp-biobench",
+  "version": "1.0.0",
+  "description": "Zero-cloud, read-only Model Context Protocol (MCP) server, CC BY 4.0 supplement pharmacokinetics datasets (NIH ODS/DSLD v9.4.0 + PubMed), and StackBiomed-BioBench v1.0 (42 biomedical LLM grounding cases).",
+  "type": "module",
+  "bin": {
+    "stackbiomed-mcp": "./mcp/stackbiomed-mcp-server.mjs"
+  },
+  "scripts": {
+    "start": "node ./mcp/stackbiomed-mcp-server.mjs",
+    "test": "node ./examples/test-mcp.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "biomedicine",
+    "pharmacology",
+    "nih-dsld",
+    "supplements",
+    "llm-benchmark",
+    "rag",
+    "pubmed"
+  ],
+  "homepage": "https://stackbiomed.com/developers/",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

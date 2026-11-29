@@ -1,0 +1,587 @@
+{
+  "title": "StackBiomed Drug-Nutrient Depletion & Nutrigenomics Knowledge Graph (v1.0)",
+  "version": "2026.11.9",
+  "releaseManifest": {
+    "siteRelease": "2026.11.9",
+    "rulesetVersion": "2026.11.9",
+    "datasetVersion": "2026.11.9",
+    "dsldParserVersion": "2.1.0",
+    "dsldCorpusVersion": "NIH DSLD v9.4.0",
+    "lastVerifiedDate": "2026-11-29"
+  },
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "attributionUrl": "https://stackbiomed.com/pharmacology/",
+  "generatedDate": "2026-11-29",
+  "clinicalSafeguard": "Educational pharmacokinetic & nutrigenomics reference only. Never modify or discontinue prescribed medications without clinician or pharmacist supervision.",
+  "guides": [
+    {
+      "slug": "metformin-vitamin-b12",
+      "title": "Metformin & Vitamin B12 Depletion: Ileal Cubam Mechanism & Monitoring",
+      "shortTitle": "Metformin & Vitamin B12",
+      "category": "drug_nutrient_depletion",
+      "drugOrGeneEntity": "Metformin (Biguanide)",
+      "affectedNutrients": [
+        "Vitamin B12 (Cobalamin)"
+      ],
+      "evidenceLevel": "human_rct",
+      "evidenceSummaryBadge": "Grade A · Clinical Trials & Systematic Reviews",
+      "molecularPathways": [
+        "Ileal Cubam Receptor (CUBN / AMN)",
+        "Calcium-Dependent IF-B12 Endocytosis",
+        "Methionine Synthase (MTR) & Methylmalonyl-CoA Mutase"
+      ],
+      "mechanismSummary": "Long-term metformin therapy impairs calcium-dependent binding of the intrinsic factor-vitamin B12 (IF-B12) complex to the cubam receptor (CUBN/AMN) in the terminal ileum. Over months to years, reduced active ileal endocytosis depletes hepatic cobalamin stores and elevates homocysteine and methylmalonic acid (MMA).",
+      "clinicalMonitoringNotes": "Clinical diabetes guidelines recommend periodic monitoring of serum Vitamin B12 (often alongside methylmalonic acid [MMA], homocysteine, and CBC/MCV) in adults on chronic metformin therapy, especially at doses >=1,500 mg/day, duration >3-4 years, or when peripheral sensory symptoms emerge. Oral passive-diffusion B12 (which bypasses IF-cubam saturation at higher doses) or clinician-directed repletion is typically discussed with the prescribing physician.",
+      "applicabilityBoundary": "Risk scales with cumulative metformin daily dose and multi-year exposure duration rather than single-day co-ingestion. Not every metformin user develops clinical deficiency; dietary intake, concurrent PPI use, and baseline renal/hepatic reserves strongly modify serum B12 trajectories.",
+      "clinicalSafeguardNote": "Educational pharmacokinetic summary only. Never alter or discontinue prescribed metformin without explicit guidance from your prescribing physician or clinical pharmacist.",
+      "relatedIngredientIds": [
+        "vitamin-b12",
+        "folate",
+        "calcium"
+      ],
+      "relatedBiomarkerIds": [
+        "homocysteine"
+      ],
+      "validationTerms": [
+        "metformin",
+        "b12"
+      ],
+      "citations": [
+        {
+          "pmid": "35491956",
+          "role": "Cubam receptor mechanism & neuropathy clinical review (Diabetes Obes Metab, 2022)",
+          "title": "Metformin-induced vitamin B12 deficiency can cause or worsen distal symmetrical, autonomic and cardiac neuropathy in the patient with diabetes.",
+          "year": 2022,
+          "journal": "Diabetes Obes Metab",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/35491956/"
+        },
+        {
+          "pmid": "35440313",
+          "role": "Systematic review of metformin-associated B12 deficiency in T2DM (Curr Diabetes Rev, 2023)",
+          "title": "Metformin-Induced Vitamin B12 Deficiency among Type 2 Diabetes Mellitus' Patients: A Systematic Review.",
+          "year": 2023,
+          "journal": "Curr Diabetes Rev",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/35440313/"
+        }
+      ],
+      "faq": [
+        {
+          "q": "How does metformin interfere with Vitamin B12 absorption?",
+          "a": "Metformin interferes with calcium-dependent membrane binding of the intrinsic factor-vitamin B12 complex to the cubam receptor (CUBN/AMN) in the terminal ileum, lowering active mucosal uptake over long-term therapy."
+        },
+        {
+          "q": "Does separating metformin and a B12 pill by 2 hours prevent depletion?",
+          "a": "Clock spacing alone does not eliminate metformin's mucosal effect in the ileum during chronic daily dosing. Clinicians instead evaluate periodic serum B12 / MMA / homocysteine monitoring and consider passive-diffusion oral B12 or supervised repletion when indicated."
+        },
+        {
+          "q": "Which lab tests best detect early metformin-associated B12 depletion?",
+          "a": "Serum total Vitamin B12 is the standard screen, while functional markers such as methylmalonic acid (MMA) and plasma homocysteine help identify tissue-level cobalamin depletion when serum B12 sits in the borderline range."
+        }
+      ],
+      "dataVersion": "2026.11.4",
+      "lastUpdated": "2026-11-26",
+      "url": "https://stackbiomed.com/pharmacology/metformin-vitamin-b12/"
+    },
+    {
+      "slug": "ppi-magnesium-b12-iron",
+      "title": "Proton Pump Inhibitors (PPIs) & Magnesium, B12, and Iron Absorption",
+      "shortTitle": "PPIs & Mg / B12 / Iron",
+      "category": "drug_nutrient_depletion",
+      "drugOrGeneEntity": "Proton Pump Inhibitors (Omeprazole, Esomeprazole, Pantoprazole)",
+      "affectedNutrients": [
+        "Magnesium",
+        "Vitamin B12",
+        "Non-Heme Iron"
+      ],
+      "evidenceLevel": "human_observational",
+      "evidenceSummaryBadge": "Grade B · Observational Meta-Analyses & Prospective Cohorts",
+      "molecularPathways": [
+        "Gastric H+/K+-ATPase Acid Suppression",
+        "Intestinal TRPM6 / TRPM7 Mg2+ Channels",
+        "Pepsin-Mediated Protein-Bound B12 Cleavage",
+        "Luminal Ferric (Fe3+) to Ferrous (Fe2+) Solubilization"
+      ],
+      "mechanismSummary": "Chronic gastric acid suppression by proton pump inhibitors alters luminal pH across the stomach and proximal duodenum. Elevated luminal pH impairs active transcellular magnesium absorption via intestinal TRPM6/TRPM7 channels, reduces pepsin cleavage of food-bound Vitamin B12, and lowers solubilization of non-heme ferric iron.",
+      "clinicalMonitoringNotes": "Severe PPI-associated hypomagnesemia occurs primarily in long-term continuous users (>1 year), especially alongside loop/thiazide diuretics or renal losses; clinicians may evaluate serum/RBC magnesium, serum B12, and ferritin during multi-year PPI regimens. Note that crystalline supplemental B12 (not protein-bound) and chelated mineral forms (Magnesium Bisglycinate, Ferrous Bisglycinate) are less dependent on gastric acid dissociation than carbonate or oxide salts.",
+      "applicabilityBoundary": "Short-course PPI courses (2-8 weeks for acute reflux or ulcer healing) rarely trigger clinically significant hypomagnesemia or iron/B12 depletion in well-nourished adults. Risk concentrates in multi-year continuous daily therapy, older adults, and concurrent diuretic users.",
+      "clinicalSafeguardNote": "Educational pharmacokinetic summary only. Abruptly stopping long-term PPIs can cause rebound acid hypersecretion; always discuss deprescribing, lab checks, or supplement adjustments with your physician.",
+      "relatedIngredientIds": [
+        "magnesium",
+        "vitamin-b12",
+        "iron",
+        "calcium"
+      ],
+      "relatedBiomarkerIds": [
+        "rbc-magnesium",
+        "ferritin",
+        "homocysteine"
+      ],
+      "validationTerms": [
+        "proton pump",
+        "magnesium"
+      ],
+      "citations": [
+        {
+          "pmid": "35652564",
+          "role": "Mechanisms of PPI-induced intestinal hypomagnesemia (Acta Physiol, 2022)",
+          "title": "Mechanisms of proton pump inhibitor-induced hypomagnesemia.",
+          "year": 2022,
+          "journal": "Acta Physiol (Oxf)",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/35652564/"
+        },
+        {
+          "pmid": "29610598",
+          "role": "12-month prospective comparative study of PPI intake on iron and B12 status (2018)",
+          "title": "Proton Pump Inhibitors Intake and Iron and Vitamin B12 Status: A Prospective Comparative Study with a Follow up of 12 Months.",
+          "year": 2018,
+          "journal": "Open Access Maced J Med Sci",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/29610598/"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Why do chronic proton pump inhibitors affect magnesium and calcium salt selection?",
+          "a": "Elevated gastric pH impairs dissolution of poorly soluble alkaline salts such as Magnesium Oxide and Calcium Carbonate and alters intestinal TRPM6 magnesium transport. Chelated or citrate forms dissolve reliably across higher gastric pH."
+        },
+        {
+          "q": "Does PPI therapy block supplemental Vitamin B12 the same way as food B12?",
+          "a": "Food-bound Vitamin B12 requires gastric acid and pepsin to separate from dietary proteins before binding intrinsic factor. Crystalline oral B12 supplements are unbound and therefore less sensitive to hypochlorhydria."
+        },
+        {
+          "q": "Who should discuss magnesium and iron lab monitoring while taking a PPI?",
+          "a": "Individuals on continuous daily PPI therapy beyond 1 year—particularly those also taking diuretics, experiencing unexplained fatigue/muscle cramps, or with borderline ferritin—should review periodic lab screening with their clinician."
+        }
+      ],
+      "dataVersion": "2026.11.4",
+      "lastUpdated": "2026-11-26",
+      "url": "https://stackbiomed.com/pharmacology/ppi-magnesium-b12-iron/"
+    },
+    {
+      "slug": "statins-coq10",
+      "title": "Statins (HMGCR Inhibition) & Coenzyme Q10 Synthesis Pathway",
+      "shortTitle": "Statins & CoQ10 (HMGCR)",
+      "category": "drug_nutrient_depletion",
+      "drugOrGeneEntity": "Statins (HMG-CoA Reductase Inhibitors)",
+      "affectedNutrients": [
+        "Coenzyme Q10 (Ubiquinone / Ubiquinol)"
+      ],
+      "evidenceLevel": "human_rct",
+      "evidenceSummaryBadge": "Grade A/B · RCT Meta-Analyses (Mixed Symptom Relief)",
+      "molecularPathways": [
+        "Mevalonate Pathway (HMGCR Inhibition)",
+        "Farnesyl Pyrophosphate (FPP) Prenylation",
+        "Mitochondrial Electron Transport Chain (Complex I/II -> III)"
+      ],
+      "mechanismSummary": "Statins inhibit HMG-CoA reductase (HMGCR), the rate-limiting enzyme of the mevalonate pathway. Because farnesyl pyrophosphate is a shared intermediate for both endogenous cholesterol biosynthesis and the polyisoprenoid tail of Coenzyme Q10, statin therapy consistently lowers circulating plasma CoQ10 concentrations (partly alongside LDL carrier reduction).",
+      "clinicalMonitoringNotes": "While biochemical reduction in serum CoQ10 is well established, randomized controlled trial meta-analyses on CoQ10 supplementation for statin-associated muscle symptoms (SAMS) show mixed results—some meta-analyses report modest myalgia improvement (e.g., 100-300 mg/day Ubiquinol/Ubiquinone with lipid-containing meals), whereas others find no statistically significant improvement over placebo. Discuss muscle symptoms and creatine kinase (CK) evaluation directly with your cardiologist or physician.",
+      "applicabilityBoundary": "Lower plasma CoQ10 during statin use does not automatically imply skeletal muscle CoQ10 deficiency or predict myopathy in every patient. CoQ10 supplementation should be framed as an optional adjunct discussed with a clinician—never as a substitute for cardiovascular lipid management.",
+      "clinicalSafeguardNote": "Educational biochemical review only. Statins reduce cardiovascular events; never stop or reduce statin dosing without consulting your prescribing clinician.",
+      "relatedIngredientIds": [
+        "coq10",
+        "omega-3",
+        "vitamin-d3"
+      ],
+      "relatedBiomarkerIds": [
+        "apob",
+        "hs-crp"
+      ],
+      "validationTerms": [
+        "statin",
+        "coenzyme q10"
+      ],
+      "citations": [
+        {
+          "pmid": "30371340",
+          "role": "Meta-analysis of CoQ10 RCTs in statin-induced myopathy (J Am Heart Assoc, 2018)",
+          "title": "Effects of Coenzyme Q10 on Statin-Induced Myopathy: An Updated Meta-Analysis of Randomized Controlled Trials.",
+          "year": 2018,
+          "journal": "J Am Heart Assoc",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/30371340/"
+        },
+        {
+          "pmid": "32179207",
+          "role": "Systematic review and meta-analysis of CoQ10 on statin myalgia & adherence (Atherosclerosis, 2020)",
+          "title": "Effect of Coenzyme Q10 on statin-associated myalgia and adherence to statin therapy: A systematic review and meta-analysis.",
+          "year": 2020,
+          "journal": "Atherosclerosis",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/32179207/"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Why do statins lower circulating CoQ10 levels?",
+          "a": "Statins block HMG-CoA reductase upstream in the mevalonate pathway, decreasing farnesyl pyrophosphate required for endogenous CoQ10 synthesis while also reducing LDL particles that carry CoQ10 in blood."
+        },
+        {
+          "q": "Is CoQ10 proven to eliminate statin-associated muscle pain in everyone?",
+          "a": "No. RCT meta-analyses yield mixed findings—some trials show modest symptom reduction at 100-300 mg/day while other high-quality reviews show no clear superiority over placebo. Unexplained muscle pain on statins should always be evaluated medically."
+        },
+        {
+          "q": "Does CoQ10 interfere with statin cholesterol lowering?",
+          "a": "Published clinical studies indicate that supplemental CoQ10 does not blunt the ApoB / LDL-cholesterol lowering effect of statins, though CoQ10 can modestly interact with warfarin (vitamin K-like structure) and warrants pharmacist review."
+        }
+      ],
+      "dataVersion": "2026.11.4",
+      "lastUpdated": "2026-11-26",
+      "url": "https://stackbiomed.com/pharmacology/statins-coq10/"
+    },
+    {
+      "slug": "mthfr-c677t-folate-5mthf",
+      "title": "MTHFR C677T Polymorphism: L-5-MTHF vs. Synthetic Folic Acid & Homocysteine",
+      "shortTitle": "MTHFR C677T & 5-MTHF",
+      "category": "nutrigenomics",
+      "drugOrGeneEntity": "MTHFR Gene (C677T / rs1801133 Variant)",
+      "affectedNutrients": [
+        "Folate (L-5-MTHF)",
+        "Vitamin B2 (Riboflavin)",
+        "Vitamin B12"
+      ],
+      "evidenceLevel": "human_rct",
+      "evidenceSummaryBadge": "Grade A · Nutrigenomics RCTs & Reviews",
+      "molecularPathways": [
+        "5,10-Methylenetetrahydrofolate Reductase (MTHFR)",
+        "Dihydrofolate Reductase (DHFR) Reduction Limit",
+        "FAD / Riboflavin Cofactor Stabilization",
+        "Homocysteine Remethylation (MTR / B12)"
+      ],
+      "mechanismSummary": "The common MTHFR C677T polymorphism encodes a thermolabile enzyme with reduced FAD cofactor binding affinity, lowering enzymatic conversion of 5,10-methylenetetrahydrofolate to bioactive L-5-methyltetrahydrofolate (5-MTHF) by ~30-35% in CT heterozygotes and up to ~65-70% in TT homozygotes when folate/riboflavin status is low.",
+      "clinicalMonitoringNotes": "Functional impact is evaluated via fasting plasma Homocysteine and serum/RBC folate alongside Vitamin B12 (to prevent B12-masking). L-5-MTHF directly bypasses both DHFR saturation and MTHFR reduction steps without generating unmetabolized folic acid (UMFA), while Riboflavin (Vitamin B2, precursor to FAD) helps stabilize the thermolabile MTHFR TT enzyme.",
+      "applicabilityBoundary": "Carrying an MTHFR C677T variant is common and NOT a standalone disease diagnosis. Many heterozygous (CT) and folate-replete homozygous (TT) individuals maintain normal homocysteine without megadosing. Note also that only synthetic folic acid carries the 1,000 mcg/day adult NIH UL (and folic acid remains the only form directly studied in neural tube defect pregnancy prevention RCTs).",
+      "clinicalSafeguardNote": "Educational nutrigenomics guide only. Genetic test results and high-dose methylation protocols—especially during preconception or pregnancy—should always be guided by a qualified clinician.",
+      "relatedIngredientIds": [
+        "folate",
+        "vitamin-b2",
+        "vitamin-b12",
+        "vitamin-b6"
+      ],
+      "relatedBiomarkerIds": [
+        "homocysteine"
+      ],
+      "validationTerms": [
+        "mthfr",
+        "homocysteine"
+      ],
+      "citations": [
+        {
+          "pmid": "40282401",
+          "role": "Comprehensive clinical review of MTHFR gene polymorphisms and folate cycle (Genes, 2025)",
+          "title": "MTHFR Gene Polymorphisms: A Single Gene with Wide-Ranging Clinical Implications-A Review.",
+          "year": 2025,
+          "journal": "Genes (Basel)",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/40282401/"
+        },
+        {
+          "pmid": "22230384",
+          "role": "Human RCT of MTHFR C677T & MTR genotypes on homocysteine response (Nutr J, 2012)",
+          "title": "MTHFR C677T and MTR A2756G polymorphisms and the homocysteine lowering efficacy of different doses of folic acid in hypertensive Chinese adults.",
+          "year": 2012,
+          "journal": "Nutr J",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/22230384/"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Why does Vitamin B2 (Riboflavin) matter for MTHFR C677T?",
+          "a": "The C677T substitution weakens binding of the flavin adenine dinucleotide (FAD) cofactor derived from Riboflavin. Adequate B2 status stabilizes the MTHFR enzyme structure and supports homocysteine regulation in TT homozygotes."
+        },
+        {
+          "q": "Does the 1,000 mcg NIH Folate Upper Limit apply equally to L-5-MTHF and synthetic folic acid?",
+          "a": "The adult NIH UL of 1,000 mcg DFE/day applies specifically to synthetic folic acid from fortified foods and supplements due to unmetabolized folic acid and potential B12-deficiency hematologic masking; however, high doses of any folate still warrant checking Vitamin B12 status."
+        },
+        {
+          "q": "Should everyone with MTHFR C677T take high-dose methylated B-vitamins?",
+          "a": "No. Checking actual fasting plasma homocysteine and serum B12 is far more informative than genotype alone, as folate-replete carriers often maintain healthy homocysteine with standard physiological intakes."
+        }
+      ],
+      "dataVersion": "2026.11.4",
+      "lastUpdated": "2026-11-26",
+      "url": "https://stackbiomed.com/pharmacology/mthfr-c677t-folate-5mthf/"
+    },
+    {
+      "slug": "cyp3a4-pgp-botanical-interactions",
+      "title": "CYP3A4, CYP2D6 & P-gp Modulation: Berberine, Curcumin & Quercetin DDI Audit",
+      "shortTitle": "CYP3A4 & P-gp Botanicals",
+      "category": "enzyme_transporter_ddi",
+      "drugOrGeneEntity": "Cytochrome P450 (CYP3A4 / CYP2D6 / CYP2C9) & ABCB1 (P-gp)",
+      "affectedNutrients": [
+        "Berberine",
+        "Curcumin",
+        "Quercetin"
+      ],
+      "evidenceLevel": "human_rct",
+      "evidenceSummaryBadge": "Grade A/B · Human Clinical Probe Trials & Reviews",
+      "molecularPathways": [
+        "Hepatic & Intestinal CYP3A4 / CYP2D6 / CYP2C9",
+        "P-Glycoprotein Efflux Transporter (ABCB1 / MDR1)",
+        "Organic Anion Transporting Polypeptides (OATP1B1)"
+      ],
+      "mechanismSummary": "Bioactive polyphenols and alkaloids are not metabolically inert. Human clinical probe-drug trials demonstrate that repeated oral Berberine administration (300 mg three times daily for 14 days) significantly inhibits human CYP2D6, CYP2C9, and CYP3A4 enzymatic activity, while concentrated Curcumin and Quercetin formulations can modulate intestinal P-gp (ABCB1) and CYP/OATP transporters.",
+      "clinicalMonitoringNotes": "Pharmacokinetic interactions are most clinically consequential for narrow-therapeutic-index (NTI) prescription medications cleared by CYP3A4/CYP2D6/CYP2C9 or P-gp—including calcineurin inhibitors (cyclosporine, tacrolimus), direct oral anticoagulants (DOACs), warfarin, certain statins, calcium channel blockers, and antiarrhythmics. Always screen concentrated botanical extracts with a clinical pharmacist before stacking alongside prescription therapy.",
+      "applicabilityBoundary": "In-vitro microsome IC50 data frequently overestimate clinical interaction magnitude for poorly absorbed native botanical powders; however, repeated high-dose Berberine and lipid-enhanced phytosome/piperine formulations achieve meaningful enterocyte and hepatic concentrations in humans.",
+      "clinicalSafeguardNote": "Educational drug-botanical interaction reference only. StackBiomed does not replace a full clinical pharmacist medication therapy management (MTM) drug-drug interaction screen.",
+      "relatedIngredientIds": [
+        "berberine",
+        "curcumin",
+        "quercetin"
+      ],
+      "relatedBiomarkerIds": [
+        "fasting-insulin",
+        "apob",
+        "hs-crp"
+      ],
+      "validationTerms": [
+        "berberine",
+        "cytochrome"
+      ],
+      "citations": [
+        {
+          "pmid": "21870106",
+          "role": "Human clinical study showing repeated berberine inhibits CYP2D6, CYP2C9 & CYP3A4 (Eur J Clin Pharmacol, 2012)",
+          "title": "Repeated administration of berberine inhibits cytochromes P450 in humans.",
+          "year": 2012,
+          "journal": "Eur J Clin Pharmacol",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/21870106/"
+        },
+        {
+          "pmid": "39141022",
+          "role": "Review of Berberis vulgaris and berberine effects on cytochrome P450 enzymes (2025)",
+          "title": "Effects of Berberis vulgaris, and its active constituent berberine on cytochrome P450: a review.",
+          "year": 2025,
+          "journal": "Naunyn Schmiedebergs Arch Pharmacol",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/39141022/"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Does Berberine affect prescription drug metabolism in humans?",
+          "a": "Yes. A human probe-drug trial (PMID 21870106) demonstrated that repeated daily oral berberine significantly reduces CYP2D6, CYP2C9, and CYP3A4 metabolic activity, potentially elevating blood exposure to substrate medications."
+        },
+        {
+          "q": "Why do phytosome or piperine-enhanced curcumin formulas carry higher interaction caution?",
+          "a": "Bioavailability enhancers (such as piperine or phospholipid phytosomes) sharply increase luminal and portal bioavailability, and piperine itself is an established inhibitor of CYP3A4 and P-gp efflux."
+        },
+        {
+          "q": "Can timing separation alone eliminate CYP3A4 enzyme inhibition?",
+          "a": "No. Unlike simple mineral chelation in the stomach, repeated CYP450 enzyme inhibition persists across dosing intervals for days. Pharmacist screening of concurrent prescription substrates is required."
+        }
+      ],
+      "dataVersion": "2026.11.4",
+      "lastUpdated": "2026-11-26",
+      "url": "https://stackbiomed.com/pharmacology/cyp3a4-pgp-botanical-interactions/"
+    },
+    {
+      "slug": "levothyroxine-iron-calcium-spacing",
+      "title": "Levothyroxine (L-T4) & Divalent Cations (Calcium, Iron, Magnesium): 4-Hour Spacing",
+      "shortTitle": "Levothyroxine & Ca / Fe / Mg",
+      "category": "absorption_chelation",
+      "drugOrGeneEntity": "Levothyroxine Sodium (L-T4)",
+      "affectedNutrients": [
+        "Calcium",
+        "Iron",
+        "Magnesium"
+      ],
+      "evidenceLevel": "review",
+      "evidenceSummaryBadge": "Grade A/B · Systematic Reviews & Clinical Guidelines",
+      "molecularPathways": [
+        "Luminal Divalent Cation-Thyroxine Chelation",
+        "Gastric Acid Tablet Dissolution",
+        "Jejunal & Ileal OATP / MCT8 Thyroid Uptake"
+      ],
+      "mechanismSummary": "Levothyroxine (L-T4) is a narrow-therapeutic-index hormone dosed in micrograms whose fractional intestinal absorption (~60-80% fasted) depends on unimpeded gastric dissolution and mucosal transfer. Co-ingesting divalent or trivalent mineral supplements—especially Calcium salts, elemental Iron, and Magnesium—forms poorly soluble luminal complexes that markedly reduce L-T4 bioavailability and elevate TSH.",
+      "clinicalMonitoringNotes": "Endocrinology prescribing guidance standardly recommends taking oral tablet Levothyroxine on an empty stomach with water, separated by at least 4 hours from Calcium, Iron, Magnesium, or multivitamins containing mineral salts. If switching supplement schedules or brand formulations, clinicians typically recheck serum TSH / Free T4 after 6-8 weeks.",
+      "applicabilityBoundary": "Applies primarily to standard solid tablet levothyroxine co-ingested within the gastric/duodenal transit window; soft-gel or oral liquid L-T4 formulations exhibit altered dissolution profiles, though spacing mineral chelators remains conservative standard practice unless otherwise directed by an endocrinologist.",
+      "clinicalSafeguardNote": "Educational pharmacokinetic timing reference only. Never modify levothyroxine dose or timing routines without consulting your prescribing endocrinologist or primary clinician.",
+      "relatedIngredientIds": [
+        "calcium",
+        "iron",
+        "magnesium",
+        "iodine",
+        "selenium"
+      ],
+      "relatedBiomarkerIds": [
+        "ferritin",
+        "rbc-magnesium"
+      ],
+      "validationTerms": [
+        "levothyroxine",
+        "absorption"
+      ],
+      "citations": [
+        {
+          "pmid": "33801406",
+          "role": "Systematic review of levothyroxine interactions with food and dietary supplements (Pharmaceuticals, 2021)",
+          "title": "Levothyroxine Interactions with Food and Dietary Supplements-A Systematic Review.",
+          "year": 2021,
+          "journal": "Pharmaceuticals (Basel)",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/33801406/"
+        },
+        {
+          "pmid": "28153426",
+          "role": "Clinical review of gastrointestinal factors affecting levothyroxine absorption (Clin Ther, 2017)",
+          "title": "Factors Affecting Gastrointestinal Absorption of Levothyroxine: A Review.",
+          "year": 2017,
+          "journal": "Clin Ther",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/28153426/"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Why must Calcium and Iron supplements be separated from Levothyroxine by 4 hours?",
+          "a": "Calcium and iron cations directly bind levothyroxine molecules inside the GI lumen to form insoluble complexes, lowering hormone absorption and risking destabilized TSH levels."
+        },
+        {
+          "q": "Does a standard multivitamin interfere with Levothyroxine?",
+          "a": "Yes, if the multivitamin contains calcium, iron, magnesium, or zinc—which most commercial multivitamins do. Taking the multivitamin with midday or evening meals preserves the 4-hour morning window after L-T4."
+        },
+        {
+          "q": "What about Iodine and Selenium if I take Levothyroxine?",
+          "a": "While selenium and iodine participate in deiodinase and thyroid hormone pathways, excess iodine (>1,100 mcg NIH UL) can destabilize thyroid autoimmunity; discuss thyroid-active nutrients directly with your endocrinologist."
+        }
+      ],
+      "dataVersion": "2026.11.4",
+      "lastUpdated": "2026-11-26",
+      "url": "https://stackbiomed.com/pharmacology/levothyroxine-iron-calcium-spacing/"
+    },
+    {
+      "slug": "warfarin-vitamin-k2-anticoagulants",
+      "title": "Warfarin (VKAs) & Vitamin K2 (MK-7), Vitamin E, and Omega-3: INR Stability & Bleeding",
+      "shortTitle": "Warfarin & Vitamin K2 / E",
+      "category": "enzyme_transporter_ddi",
+      "drugOrGeneEntity": "Warfarin & Vitamin K Antagonists (VKAs)",
+      "affectedNutrients": [
+        "Vitamin K2 (Menaquinone-7)",
+        "Vitamin E (High-Dose Alpha-Tocopherol)",
+        "Omega-3 (High-Dose EPA + DHA)"
+      ],
+      "evidenceLevel": "human_rct",
+      "evidenceSummaryBadge": "Grade A · Human Anticoagulation Dose-Response Trial & Reviews",
+      "molecularPathways": [
+        "Vitamin K Epoxide Reductase (VKORC1)",
+        "Gamma-Glutamyl Carboxylation of Clotting Factors II, VII, IX, X",
+        "Platelet Aggregation & Vitamin K-Dependent Coagulation Cascade"
+      ],
+      "mechanismSummary": "Warfarin and coumarin vitamin K antagonists (VKAs) inhibit VKORC1, blocking regeneration of reduced vitamin K needed to activate clotting factors II, VII, IX, and X. Because long-chain Menaquinone-7 (Vitamin K2, MK-7) has a prolonged multi-day half-life and high hepatic bioavailability, a controlled human dose-response trial (`23530987`) demonstrated that even low supplemental MK-7 doses (10–45 mcg/day) significantly lowered INR stability in anticoagulated volunteers.",
+      "clinicalMonitoringNotes": "Patients taking warfarin or acenocoumarol must NOT start or stop Vitamin K2 (MK-7/MK-4) supplements without anticoagulation clinic approval and frequent INR monitoring—including hidden MK-7 inside combination D3+K2 drops or multivitamins. High-dose Vitamin E (>=400 mg/day) and high-dose Omega-3 (>=3,000 mg/day) also warrant pharmacist/clinician bleeding evaluation alongside anticoagulants. Note that direct oral anticoagulants (DOACs such as apixaban or rivaroxaban) do not operate via VKORC1, though bleeding-risk botanicals/high-dose omega-3 still require clinician review.",
+      "applicabilityBoundary": "Direct VKORC1 antagonism applies specifically to Vitamin K antagonists (warfarin, acenocoumarol, phenprocoumon), NOT to Factor Xa or direct thrombin inhibitors (DOACs). Consistent dietary vitamin K1 intake is managed differently from sudden supplemental MK-7 bolus additions.",
+      "clinicalSafeguardNote": "Educational anticoagulation interaction briefing only. Never adjust warfarin dosage or add Vitamin K2, Vitamin E, or high-dose Omega-3 without direct approval from your anticoagulation clinic or prescribing physician.",
+      "relatedIngredientIds": [
+        "vitamin-k2",
+        "vitamin-e",
+        "omega-3",
+        "vitamin-d3"
+      ],
+      "relatedBiomarkerIds": [
+        "25-oh-vitamin-d",
+        "omega-3-index"
+      ],
+      "validationTerms": [
+        "vitamin k",
+        "anticoagulant"
+      ],
+      "citations": [
+        {
+          "pmid": "23530987",
+          "role": "Human dose-response trial showing 10-45 mcg/day MK-7 interferes with VKA INR stability (J Thromb Haemost, 2013)",
+          "title": "Effect of low-dose supplements of menaquinone-7 (vitamin K2 ) on the stability of oral anticoagulant treatment: dose-response relationship in healthy volunteers.",
+          "year": 2013,
+          "journal": "J Thromb Haemost",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/23530987/"
+        },
+        {
+          "pmid": "2191810",
+          "role": "Clinical pharmacology review of warfarin and vitamin K-dependent coagulation proteins (1990)",
+          "title": "Warfarin and vitamin K.",
+          "year": 1990,
+          "journal": "Clin Cardiol",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/2191810/"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can I take a Vitamin D3 + K2 combo supplement if I take Warfarin?",
+          "a": "No—not without explicit anticoagulation clinic supervision. Even 10–45 mcg/day of Vitamin K2 (MK-7) can significantly destabilize INR on warfarin (PMID 23530987). Standalone Vitamin D3 without K2 is commonly discussed with clinicians instead."
+        },
+        {
+          "q": "Does Vitamin K2 interact with Eliquis (apixaban) or Xarelto (rivaroxaban)?",
+          "a": "Unlike warfarin, direct oral anticoagulants (DOACs) inhibit Factor Xa or thrombin directly rather than VKORC1, so dietary/supplemental vitamin K does not antagonize their mechanism. Always verify full supplement lists with your pharmacist for bleeding-risk botanicals or CYP3A4/P-gp modulators."
+        },
+        {
+          "q": "Why does StackBiomed suppress the D3+K2 optimization tip when Anticoagulant Rx is toggled on?",
+          "a": "Safety rules strictly override optimization heuristics: when Anticoagulant Rx is active, StackBiomed automatically suppresses optional Vitamin K2 pairing suggestions and raises a high-priority safety review flag if K2 is detected."
+        }
+      ],
+      "dataVersion": "2026.11.7",
+      "lastUpdated": "2026-11-28",
+      "url": "https://stackbiomed.com/pharmacology/warfarin-vitamin-k2-anticoagulants/"
+    },
+    {
+      "slug": "acei-arb-potassium-hyperkalemia",
+      "title": "ACE Inhibitors, ARBs & Potassium Supplements: Aldosterone Suppression & Hyperkalemia",
+      "shortTitle": "ACEi / ARB & Potassium",
+      "category": "enzyme_transporter_ddi",
+      "drugOrGeneEntity": "ACE Inhibitors & ARBs (RAAS Inhibitors: Lisinopril, Losartan, Valsartan)",
+      "affectedNutrients": [
+        "Potassium (Electrolyte Powders & Salt Substitutes)",
+        "Magnesium (Renal Clearance Context)"
+      ],
+      "evidenceLevel": "review",
+      "evidenceSummaryBadge": "Grade A/B · Clinical Nephrology & Hyperkalemia Guidelines",
+      "molecularPathways": [
+        "Renin-Angiotensin-Aldosterone System (RAAS) Blockade",
+        "Distal Nephron Aldosterone-Sensitive ROMK & ENaC Channels",
+        "Renal Potassium Excretion & Serum Electrolyte Homeostasis"
+      ],
+      "mechanismSummary": "ACE inhibitors and angiotensin receptor blockers (ARBs) reduce angiotensin II signaling and downstream aldosterone secretion. Lower aldosterone downregulates sodium reabsorption (ENaC) and potassium secretion (ROMK) in the renal collecting duct, narrowing the kidney's safety margin for clearing extra potassium from concentrated electrolyte powders, potassium citrate supplements, or KCl salt substitutes.",
+      "clinicalMonitoringNotes": "Clinical reviews (`17933080`, `31800080`) identify RAAS inhibitors—especially when combined with reduced eGFR/chronic kidney disease, diabetes, advanced age, or mineralocorticoid receptor antagonists (spironolactone/eplerenone)—as major drivers of clinically dangerous hyperkalemia. Individuals on ACEi/ARB therapy should audit hidden potassium doses in hydration mixes (often 400–1,000 mg/scoop) and confirm serum potassium and renal function (BMP/CMP) with their prescribing clinician before adding supplemental potassium.",
+      "applicabilityBoundary": "Healthy individuals with normal renal function (eGFR >60) eating whole foods rarely develop hyperkalemia from standard 99 mg OTC capsules alone; risk climbs sharply with concentrated 500–1,000+ mg electrolyte scoops, KCl salt substitutes, NSAIDs, dehydration, or impaired kidney function.",
+      "clinicalSafeguardNote": "Educational nephrology/pharmacology summary only. Never discontinue ACE inhibitors or ARBs on your own—they protect cardiovascular and renal outcomes; always review potassium supplements and BMP labs with your physician.",
+      "relatedIngredientIds": [
+        "potassium",
+        "magnesium"
+      ],
+      "relatedBiomarkerIds": [
+        "rbc-magnesium",
+        "alt-liver-enzyme"
+      ],
+      "validationTerms": [
+        "hyperkalemia",
+        "potassium"
+      ],
+      "citations": [
+        {
+          "pmid": "17933080",
+          "role": "Clinical approach to hyperkalemia detailing ACE inhibitors, ARBs, aldosterone antagonists & renal potassium excretion (2007)",
+          "title": "Approach to hyperkalemia.",
+          "year": 2007,
+          "journal": "Acta Med Indones",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/17933080/"
+        },
+        {
+          "pmid": "31800080",
+          "role": "Pathophysiology, risk factors and clinical consequences of hyperkalemia & distal nephron potassium transporters (Nat Rev Nephrol, 2019)",
+          "title": "Hyperkalemia: pathophysiology, risk factors and consequences.",
+          "year": 2019,
+          "journal": "Nephrol Dial Transplant",
+          "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/31800080/"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Why are high-potassium electrolyte powders risky on Lisinopril or Losartan?",
+          "a": "ACE inhibitors and ARBs blunt aldosterone-mediated renal potassium excretion. Adding 500–1,000 mg/scoop potassium electrolyte mixes or potassium-chloride salt substitutes on top of RAAS blockade can push serum potassium into dangerous hyperkalemic territory, particularly if kidney function is reduced."
+        },
+        {
+          "q": "Why are OTC US potassium capsules usually limited to 99 mg?",
+          "a": "FDA regulations historically limited solid oral potassium supplement tablets/capsules to <=99 mg per unit due to small-bowel mucosal ulceration risk with concentrated potassium chloride solids—however, powdered electrolyte drink mixes commonly contain 400–1,000 mg potassium per scoop."
+        },
+        {
+          "q": "Which blood test monitors potassium safety while on an ACE inhibitor or ARB?",
+          "a": "A Basic or Comprehensive Metabolic Panel (BMP/CMP) measures serum potassium, creatinine, and eGFR; clinicians routinely recheck BMP panels after starting or adjusting RAAS inhibitor doses."
+        }
+      ],
+      "dataVersion": "2026.11.7",
+      "lastUpdated": "2026-11-28",
+      "url": "https://stackbiomed.com/pharmacology/acei-arb-potassium-hyperkalemia/"
+    }
+  ]
+}
